@@ -1,3 +1,6 @@
+### Steve Jobs
+> And it comes from saying no to 1,000 things to make sure we don’t get on the wrong track or try to do too much. We’re always thinking about new markets we could enter, but it’s only by saying no that you can concentrate on the things that are really important.
+
 #### Releasing IP before it is too late
 
 ```
@@ -55,7 +58,8 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 - NFC / RFID
 - See also: https://onlycoin.com/
 - ICE (in case of emergency)
-- Blood Group, permission to take organs 
+- Blood Group, permission to take organs
+- It can be extended for key rings
 
 ### Wedding rings
 - http://nfcring.com/ - it's already happening!
