@@ -16,11 +16,11 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 
 ***
 ### Table of contents
-* (Little Baby Ideas)[#little-baby-ideas]
-* (Directly Related)[#directly-related]
-* (Communication)[#communication]
-* (Knowledge Organisaion)[#knowledge-organisation]
-* (Kind of Random)[#kind-of-random]
+* [Little Baby Ideas](#little-baby-ideas)
+* [Directly Related](#directly-related)
+* [Communication](#communication)
+* [Knowledge Organisaion](#knowledge-organisation)
+* [Kind of Random](#kind-of-random)
 
 ***
 
