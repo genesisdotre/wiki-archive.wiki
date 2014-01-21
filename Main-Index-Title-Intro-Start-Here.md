@@ -16,11 +16,11 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 
 ***
 ### Table of contents
-* [Little Baby Ideas](#little-baby-ideas)
-* [Directly Related](#directly-related)
-* [Communication](#communication)
-* [Knowledge Organisaion](#knowledge-organisation)
-* [Kind of Random](#kind-of-random)
+* [Little Baby Ideas](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#little-baby-ideas)
+* [Directly Related](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#directly-related)
+* [Communication](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#communication)
+* [Knowledge Organisaion](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#knowledge-organisation)
+* [Kind of Random](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#kind-of-random)
 
 ***
 
