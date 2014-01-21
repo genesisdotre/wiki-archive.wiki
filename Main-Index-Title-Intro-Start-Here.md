@@ -14,9 +14,19 @@ This Wiki page is the result of the recent research:
 
 There are so many wiki platforms and even this one doesn't meet all the criteria (offline first) yet it has **timestamping feature** and it can be proven beyond doubt that such and such content existed at a given time. I also believe in github mission to store documents for extended periods of time.
 
+***
+### Table of contents
+* (Little Baby Ideas)[#little-baby-ideas]
+* (Directly Related)[#directly-related]
+* (Communication)[#communication]
+* (Knowledge Organisaion)[#knowledge-organisation]
+* (Kind of Random)[#kind-of-random]
+
+***
+
 #Little Baby Ideas
 
-###Toothbrush
+### Toothbrush
 - she's 1.5 year old
 - scaling down regular toothbrush doesn't work
 - it has to be redesigned from ground-up
@@ -63,7 +73,7 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 - related: http://en.wikipedia.org/wiki/Sinclair_C5 + http://www.sinclairzx.com/spec-x-1.html
 
 #Communication
- ### iPhone holder 
+### iPhone holder 
 * so the wireless keyboard act as a base
  
 ### Digital Window
