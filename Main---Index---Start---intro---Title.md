@@ -118,7 +118,6 @@ _(I believe it already exists)_
  
 ### Open Source legal documents
 * Most of the contracts are pretty much the same.
-And they favour mostly employers.
-Employee has little to no rights.
-I would really like to keep my IP, patents and right to stuff I do in my free time, on my own equipment, that is unrelated to my role.
-I just don't get why 
+* And they favour mostly employers.
+* Employee has little to no rights (see preamble to this wiki)
+* I would really like to keep my IP, patents and right to stuff I do in my free time, on my own equipment, that is unrelated to my role.
