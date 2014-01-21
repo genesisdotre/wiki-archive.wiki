@@ -38,12 +38,8 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 - Initial idea was to use a bathtub - http://www.youtube.com/watch?v=SL5xDIvS2Ek
 - It has to be transported as registered luggage (no bathtubs)
  
-# All others
-### Electroluminescent Clothing
-- Goal: Lady Gaga wears it
-- many sensors, reactive to the environment
-
-#### Vibrating wallet
+# Directly related
+### Vibrating wallet
 - I lost my phone countless times, most recently: just after I got it insured.
 - Why my wallet is not vibrating when it is located more that 15 meters away?
 - NFC / RFID
@@ -66,22 +62,8 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 - safe, reliable economic vehicle for 1 person 
 - related: http://en.wikipedia.org/wiki/Sinclair_C5 + http://www.sinclairzx.com/spec-x-1.html
 
-### Vertical food production
-- It's related to a wider goal of achieving self-reliance.
-- more plants = more oxygen
- 
-### Super-fancy web framework
-_(I believe it already exists)_
-* Offline First
-* All links loaded via AJAX
-* "wetware" - perception of speed - potentially using loaders / spinners / progress bars
-* Prefetching content when idle 
-* Minimal footprint
-* Hosted on Dropbox
-* Using natural folder structure
-* Related: FTLabs + http://www.igvita.com/ 
- 
-### iPhone holder 
+#Communication
+ ### iPhone holder 
 * so the wireless keyboard act as a base
  
 ### Digital Window
@@ -93,12 +75,18 @@ _(I believe it already exists)_
 * Displaying plan for a day
 * Monitoring medical data
  
-### Organic Raspberry Produce
-* There are rural areas of Poland with really cheap labour (and uber-delicious raspberries)
- 
-### Black PR Company
-* Some rumours here and there: "he hasn't denied being a ..." (you can link to me)
- 
+# Knowledge Organisation
+### Super-fancy web framework
+_(I believe it already exists)_
+* Offline First
+* All links loaded via AJAX
+* "wetware" - perception of speed - potentially using loaders / spinners / progress bars
+* Prefetching content when idle 
+* Minimal footprint
+* Hosted on Dropbox *(easily exportable)*
+* Using natural folder structure *(so files can be edited online and offline)
+* Related: FTLabs + http://www.igvita.com/ 
+
 ### Workflowy on steroids
 * This is the best note-taking app ever.
 * I'm missing some features so I regularly mail to the founder offering them my commitment. 
@@ -121,3 +109,19 @@ _(I believe it already exists)_
 * And they favour mostly employers.
 * Employee has little to no rights (see preamble to this wiki)
 * I would really like to keep my IP, patents and right to stuff I do in my free time, on my own equipment, that is unrelated to my role.
+
+#Kind of random
+*(totally no experience in that)*
+### Electroluminescent Clothing
+- Goal: Lady Gaga wears it
+- many sensors, reactive to the environment
+
+### Vertical food production
+- It's related to a wider goal of achieving self-reliance.
+- more plants = more oxygen
+
+### Organic Raspberry Produce
+* There are rural areas of Poland with really cheap labour (and uber-delicious raspberries)
+ 
+### Black PR Company
+* Some rumours here and there: "he hasn't denied being a ..." (you can link to me)
