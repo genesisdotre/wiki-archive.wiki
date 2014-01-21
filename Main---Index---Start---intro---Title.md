@@ -71,47 +71,53 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 - more plants = more oxygen
  
 ### Super-fancy web framework
-(I believe it already exists)
-Offline First
-All links loaded via ajax
-Prefetching content when idle // related: http://www.igvita.com/ (working on "wetware" - perception of speed - potentially using loaders / spinners / progress bars)
-Minimal footprint
-Hosted on Dropbox
-Using natural folder structure
+_(I believe it already exists)_
+* Offline First
+* All links loaded via AJAX
+* "wetware" - perception of speed - potentially using loaders / spinners / progress bars
+* Prefetching content when idle 
+* Minimal footprint
+* Hosted on Dropbox
+* Using natural folder structure
+* Related: FTLabs + http://www.igvita.com/ 
  
-iPhone holder 
-makerbot thingiverse
+### iPhone holder 
+* so the wireless keyboard act as a base
  
-Digital Window (24/7 Skype)
-Nanny.
+### Digital Window
+* Skype / Hangout that is open 24/7
  
-Simplified Tablet for 80+
-Allowing to call for help, contact 3 frequent contacts.
-Easily hackable.
+### Simplified Tablet for 80+
+* Allowing to call for help
+* Contact 3 frequent contacts.
+* Displaying plan for a day
+* Monitoring medical data
  
-Organic Raspberry Produce
-There are rural areas of Poland with really cheap labour (and uber-delicious raspberries)
+### Organic Raspberry Produce
+* There are rural areas of Poland with really cheap labour (and uber-delicious raspberries)
  
-Black PR Company
-Some romours here and there: "he hasn't denied being a ..." (you can link to me)
+### Black PR Company
+* Some rumours here and there: "he hasn't denied being a ..." (you can link to me)
  
-Workflowy on steroids
-This is the best note-taking app ever. I'm missing some features so I regularly mail to the founder offering them my commitment. 
-Client Side Encryption
-Keeping everything I type secure: http://bitwiseshiftleft.github.io/sjcl/
+### Workflowy on steroids
+* This is the best note-taking app ever.
+* I'm missing some features so I regularly mail to the founder offering them my commitment. 
+* Client Side Encryption: http://bitwiseshiftleft.github.io/sjcl/
+* Support for multiline code snippets
 
-Long term storage
-They say it's paper... I actually keep my bitcoins here - http://icevault.ch/ - so I do have incentive to link to their website (so they don't go out of business anytime soon)
+### Long term storage
+* They say it's paper... 
+* I keep my bitcoins here: http://icevault.ch/
+* I would like certain data to be preserved indefinitely
+* Potentially send data into outer space?
  
+### Stackoverflow for Legal and Psychology counselling
+* People are looking for help online anyway. Why don't democratize help?
+* I remember commenting on one of the posts with a disclaimer "I am not a lawyer" even thought I knew the answer perfectly.
+* Let's quantify all the circumstances and let the computer decide.
  
-Stackoverflow for Legal and Psychology counselling
-People are looking for help online anyway. Why don't democratize help?
-I remember commenting on one of the posts with a disclaimer "I am not a lawyer" even thought I knew the answer perfectly.
-Let's quantify all the circumstances and let the computer decide.
-I know - I think too much. Last time my decision about hotel depended on car-rental agency and whether they charge extra for child seat!!! (ridicolous) Explanation: going all inclusive vs buying everything separately. It was generally a poor decision to on holiday and count money at all. Willing to find balance in everything I do. I believe that even this wiki page - with plenty of random ideas - has it's application too!
- 
-Open Source legal documents
-Most of the contracts are pretty much the same.
+### Open Source legal documents
+* Most of the contracts are pretty much the same.
 And they favour mostly employers.
 Employee has little to no rights.
 I would really like to keep my IP, patents and right to stuff I do in my free time, on my own equipment, that is unrelated to my role.
