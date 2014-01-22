@@ -10,7 +10,8 @@
 ```
 
 ***
-=== Meta Idea ===
+
+### Meta Idea 
 This Wiki page is the result of the recent research:
 * https://github.com/ether/etherpad-lite/issues/190
 * https://github.com/Jermolene/TiddlyWiki5/issues/340
