@@ -10,12 +10,16 @@
 ```
 
 ***
-
+=== Meta Idea ===
 This Wiki page is the result of the recent research:
 * https://github.com/ether/etherpad-lite/issues/190
 * https://github.com/Jermolene/TiddlyWiki5/issues/340
 
 There are so many wiki platforms and even this one doesn't meet all the criteria (offline first) yet it has **timestamping feature** and it can be proven beyond doubt that such and such content existed at a given time. I also believe in github mission to store documents for extended periods of time.
+
+I would really like to create **offline first** wiki-like collaborative note-taking app that would sync using http://en.wikipedia.org/wiki/Operational_transformation That would also serve as communication in a small group: http://www.iamthespecialist.com/2014/01/how-to-communicate-in-small-self.html
+
+*(even in always connected world time before 3G activates is too long - I want my app to be always there)*
 
 ***
 ### Table of contents
