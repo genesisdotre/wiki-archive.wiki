@@ -55,7 +55,13 @@ I would really like to create **offline first** wiki-like collaborative note-tak
 - To fully enjoy the festival we would like to have a way to carry around a baby
 - Initial idea was to use a bathtub - http://www.youtube.com/watch?v=SL5xDIvS2Ek
 - It has to be transported as registered luggage (no bathtubs)
- 
+
+### Babysitting service
+- We are looking after our baby anyway
+- Use case: conference in London and someone travelling with family
+- Why there are no on-the-spot babysitting services?
+- *(while on holiday I would love to have some actual rest)*
+
 # Directly related
 ### Vibrating wallet
 - I lost my phone countless times, most recently: just after I got it insured.
