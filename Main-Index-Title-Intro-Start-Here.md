@@ -135,6 +135,12 @@ _(I believe it already exists)_
 * Employee has little to no rights (see preamble to this wiki)
 * I would really like to keep my IP, patents and right to stuff I do in my free time, on my own equipment, that is unrelated to my role.
 
+### Gmail (email) address extraction
+* Why would you spend months building mailing list?
+* Extract your existing contracts and cluster them
+* Build targeted email lists
+* *(my feeling: when promoting these ideas I'll be using it)*
+
 #Kind of random
 *(totally no experience in that)*
 ### Electroluminescent Clothing
