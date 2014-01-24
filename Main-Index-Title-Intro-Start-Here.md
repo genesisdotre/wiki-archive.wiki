@@ -11,6 +11,11 @@
 
 ***
 
+### Tax relief
+* https://twitter.com/stefek99/status/405721950124658688
+* https://groups.google.com/forum/?fromgroups#!topic/cammakespace/_FSe8XQLa_o
+* Money as debt *(some bits, stream of zeros and ones in computer system)*
+
 ### Meta Idea 
 This Wiki page is the result of the recent research:
 * https://github.com/ether/etherpad-lite/issues/190
