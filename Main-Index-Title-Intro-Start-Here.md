@@ -92,6 +92,14 @@ I would really like to create **offline first** wiki-like collaborative note-tak
 - safe, reliable economic vehicle for 1 person 
 - related: http://en.wikipedia.org/wiki/Sinclair_C5 + http://www.sinclairzx.com/spec-x-1.html
 
+### Hyper productive workspace
+- I tried hammock (doesn't work)
+- I'm using standing desk
+- Ideally I would like to leanback so everything would be projected on a dome
+- Brain-Computer Interface, gesture recognition, voice recognition
+- LeapMotion, MYO, http://minuum.com/
+- *(days of mouse and keyboard are counted)*
+
 #Communication
 ### iPhone holder 
 * so the wireless keyboard act as a base
