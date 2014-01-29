@@ -17,7 +17,7 @@
 * Money as debt *(some bits, stream of zeros and ones in computer system)*
 
 ### Meta Idea 
-This Wiki page is the result of the recent research:
+This Wiki page is the result of the recent research, I investigated what options are available out there.
 * https://github.com/ether/etherpad-lite/issues/190
 * https://github.com/Jermolene/TiddlyWiki5/issues/340
 
@@ -26,6 +26,13 @@ There are so many wiki platforms and even this one doesn't meet all the criteria
 I would really like to create **offline first** wiki-like collaborative note-taking app that would sync using http://en.wikipedia.org/wiki/Operational_transformation That would also serve as communication in a small group: http://www.iamthespecialist.com/2014/01/how-to-communicate-in-small-self.html
 
 *(even in always connected world time before 3G activates is too long - I want my app to be always there)*
+
+[29 Jan 2014] Update: https://twitter.com/stefek99/status/428322156884525056 - it seems like Hackpad offers what I've been looking for. Some of the recent examples:
+https://bit.ly/recruitment-hackpad
+https://bit.ly/africa-hackpad
+https://bit.ly/hackpad-growth
+
+It seems to me as if GoogleWave was disassembled, code open sourced and many clones has spawned. Too bad that Mozilla Etherpad - https://etherpad.mozilla.org/ - and Etherpad - http://etherpad.org/ - look totally different (not even sure if they are the same)! Hackpad (backed by YCombinator) happens to do this right, onboarding process is smooth and it just works.
 
 ***
 ### Table of contents
@@ -129,7 +136,7 @@ _(I believe it already exists)_
 * This is the best note-taking app ever.
 * I'm missing some features so I regularly mail to the founder offering them my commitment. 
 * Client Side Encryption: http://bitwiseshiftleft.github.io/sjcl/
-* Support for multiline code snippets
+* Support for multiline code snippets - already there (use note feature)
 
 ### Long term storage
 * They say it's paper... 
