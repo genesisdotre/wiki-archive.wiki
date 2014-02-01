@@ -29,9 +29,10 @@ I would really like to create **offline first** wiki-like collaborative note-tak
 *(even in always connected world time before 3G activates is too long - I want my app to be always there)*
 
 [29 Jan 2014] Update: https://twitter.com/stefek99/status/428322156884525056 - it seems like Hackpad offers what I've been looking for. Some of the recent examples:
-https://bit.ly/recruitment-hackpad
-https://bit.ly/africa-hackpad
-https://bit.ly/hackpad-growth
+
+* https://bit.ly/recruitment-hackpad
+* https://bit.ly/africa-hackpad
+* https://bit.ly/hackpad-growth
 
 It seems to me as if GoogleWave was disassembled, code open sourced and many clones has spawned. Too bad that Mozilla Etherpad - https://etherpad.mozilla.org/ - and Etherpad - http://etherpad.org/ - look totally different (not even sure if they are the same)! Hackpad (backed by YCombinator) happens to do this right, onboarding process is smooth and it just works.
 
