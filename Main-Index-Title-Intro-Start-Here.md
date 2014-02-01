@@ -20,6 +20,7 @@
 This Wiki page is the result of the recent research, I investigated what options are available out there.
 * https://github.com/ether/etherpad-lite/issues/190
 * https://github.com/Jermolene/TiddlyWiki5/issues/340
+* https://github.com/gollum/gollum/issues/795 (gollum - wiki engine powering github)
 
 There are so many wiki platforms and even this one doesn't meet all the criteria (offline first) yet it has **timestamping feature** and it can be proven beyond doubt that such and such content existed at a given time. I also believe in github mission to store documents for extended periods of time.
 
