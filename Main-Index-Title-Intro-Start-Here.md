@@ -110,6 +110,8 @@ It seems to me as if GoogleWave was disassembled, code open sourced and many clo
 #Communication
 ### iPhone holder 
 * so the wireless keyboard act as a base
+* job done: https://twitter.com/stefek99/status/427569072167845889
+![](https://pbs.twimg.com/media/Be8HzkhCAAAkH2p.jpg:large)
  
 ### Digital Window
 * Skype / Hangout that is open 24/7
