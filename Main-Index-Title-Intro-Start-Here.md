@@ -39,7 +39,7 @@ It seems to me as if GoogleWave was disassembled, code open sourced and many clo
 Wish I could use MiddleMachine:
 * https://www.facebook.com/middlemachine
 * http://www.middlemachine.com
-(still no publicly available version)
+* _(still no publicly available version)_
 
 ***
 ### Table of contents
