@@ -36,6 +36,11 @@ I would really like to create **offline first** wiki-like collaborative note-tak
 
 It seems to me as if GoogleWave was disassembled, code open sourced and many clones has spawned. Too bad that Mozilla Etherpad - https://etherpad.mozilla.org/ - and Etherpad - http://etherpad.org/ - look totally different (not even sure if they are the same)! Hackpad (backed by YCombinator) happens to do this right, onboarding process is smooth and it just works.
 
+Wish I could use MiddleMachine:
+* https://www.facebook.com/middlemachine
+* http://www.middlemachine.com
+(still no publicly available version)
+
 ***
 ### Table of contents
 * [Little Baby Ideas](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#little-baby-ideas)
