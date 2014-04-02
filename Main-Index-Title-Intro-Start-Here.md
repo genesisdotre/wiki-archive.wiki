@@ -90,6 +90,7 @@ Wish I could use MiddleMachine:
 - ICE (in case of emergency)
 - Blood Group, permission to take organs
 - It can be extended for key rings
+- It's already there: http://www.thetileapp.com/ + https://onlycoin.com/ (but I don't need cloud, I need something that will beep / vibrate if things are out of 10m range)
 
 ### Wedding rings
 - http://nfcring.com/ - it's already happening!
