@@ -180,6 +180,9 @@ _(I believe it already exists)_
 ### Vertical food production
 - It's related to a wider goal of achieving self-reliance.
 - more plants = more oxygen
+It's already happening:
+- https://groups.google.com/forum/#!searchin/london-hack-space/garden/london-hack-space/Dye4A12nbAo/DAWmhmRJM2IJ
+- https://wiki.london.hackspace.org.uk/view/Garden/Hydroponics_Veggie_Garden#Build_Progress
 
 ### Organic Raspberry Produce
 * There are rural areas of Poland with really cheap labour (and uber-delicious raspberries)
