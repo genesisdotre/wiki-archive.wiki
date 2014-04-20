@@ -1,53 +1,10 @@
-### Steve Jobs
-> And it comes from saying no to 1,000 things to make sure we don’t get on the wrong track or try to do too much. We’re always thinking about new markets we could enter, but it’s only by saying no that you can concentrate on the things that are really important.
-
-#### Releasing IP before it is too late
-
-```
-14. Intellectual Property and Related Rights
-￼14.1 All records, documents, papers, databases (including copies and summaries thereof) and other original matter, work or creation (collectively “Creations”) made or acquired by the Employee in the course of the Employment shall, together with all copyright, database rights and design rights both registerable and unregisterable that subsist in all such Creations worldwide, be and at all times remain the absolute property of the Company.
-14.2 The Employee hereby irrevocably and unconditionally waives all rights granted by Chapter IV of Part I of the Copyright, Designs and Patents Act 1988 that vest in the Employee (whether before, on or after the date hereof) in connection with the authorship of any copyright works in the course of the Employment with the Company, wherever in the world enforceable, including without limitation the right to be identified as the author of any such works and the right not to have any such works subjected to derogatory treatment.
-```
-
-***
-
-### Tax relief
-* https://twitter.com/stefek99/status/405721950124658688
-* https://groups.google.com/forum/?fromgroups#!topic/cammakespace/_FSe8XQLa_o
-* Money as debt *(some bits, stream of zeros and ones in computer system)*
-
-### Meta Idea 
-This Wiki page is the result of the recent research, I investigated what options are available out there.
-* https://github.com/ether/etherpad-lite/issues/190
-* https://github.com/Jermolene/TiddlyWiki5/issues/340
-* https://github.com/gollum/gollum/issues/795 (gollum - wiki engine powering github)
-
-There are so many wiki platforms and even this one doesn't meet all the criteria (offline first) yet it has **timestamping feature** and it can be proven beyond doubt that such and such content existed at a given time. I also believe in github mission to store documents for extended periods of time.
-
-I would really like to create **offline first** wiki-like collaborative note-taking app that would sync using http://en.wikipedia.org/wiki/Operational_transformation That would also serve as communication in a small group: http://www.iamthespecialist.com/2014/01/how-to-communicate-in-small-self.html
-
-*(even in always connected world time before 3G activates is too long - I want my app to be always there)*
-
-[29 Jan 2014] Update: https://twitter.com/stefek99/status/428322156884525056 - it seems like Hackpad offers what I've been looking for. Some of the recent examples:
-
-* https://bit.ly/recruitment-hackpad
-* https://bit.ly/africa-hackpad
-* https://bit.ly/hackpad-growth
-
-It seems to me as if GoogleWave was disassembled, code open sourced and many clones has spawned. Too bad that Mozilla Etherpad - https://etherpad.mozilla.org/ - and Etherpad - http://etherpad.org/ - look totally different (not even sure if they are the same)! Hackpad (backed by YCombinator) happens to do this right, onboarding process is smooth and it just works.
-
-Wish I could use MiddleMachine:
-* https://www.facebook.com/middlemachine
-* http://www.middlemachine.com
-* _(still no publicly available version)_
-
-***
 ### Table of contents
 * [Little Baby Ideas](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#little-baby-ideas)
 * [Directly Related](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#directly-related)
 * [Communication](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#communication)
 * [Knowledge Organisaion](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#knowledge-organisation)
 * [Kind of Random](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#kind-of-random)
+
 
 ***
 
@@ -193,3 +150,51 @@ It's already happening:
 ### iFight (find an opponent)
 * Think: Fight Club
 * Release you primate instinct!
+
+***
+
+# Meta wiki - Meta idea (how it all started)
+
+### Steve Jobs
+> And it comes from saying no to 1,000 things to make sure we don’t get on the wrong track or try to do too much. We’re always thinking about new markets we could enter, but it’s only by saying no that you can concentrate on the things that are really important.
+
+#### Releasing IP before it is too late
+
+```
+14. Intellectual Property and Related Rights
+￼14.1 All records, documents, papers, databases (including copies and summaries thereof) and other original matter, work or creation (collectively “Creations”) made or acquired by the Employee in the course of the Employment shall, together with all copyright, database rights and design rights both registerable and unregisterable that subsist in all such Creations worldwide, be and at all times remain the absolute property of the Company.
+14.2 The Employee hereby irrevocably and unconditionally waives all rights granted by Chapter IV of Part I of the Copyright, Designs and Patents Act 1988 that vest in the Employee (whether before, on or after the date hereof) in connection with the authorship of any copyright works in the course of the Employment with the Company, wherever in the world enforceable, including without limitation the right to be identified as the author of any such works and the right not to have any such works subjected to derogatory treatment.
+```
+
+***
+
+### Tax relief
+* https://twitter.com/stefek99/status/405721950124658688
+* https://groups.google.com/forum/?fromgroups#!topic/cammakespace/_FSe8XQLa_o
+* Money as debt *(some bits, stream of zeros and ones in computer system)*
+
+### Meta Idea 
+This Wiki page is the result of the recent research, I investigated what options are available out there.
+* https://github.com/ether/etherpad-lite/issues/190
+* https://github.com/Jermolene/TiddlyWiki5/issues/340
+* https://github.com/gollum/gollum/issues/795 (gollum - wiki engine powering github)
+
+There are so many wiki platforms and even this one doesn't meet all the criteria (offline first) yet it has **timestamping feature** and it can be proven beyond doubt that such and such content existed at a given time. I also believe in github mission to store documents for extended periods of time.
+
+I would really like to create **offline first** wiki-like collaborative note-taking app that would sync using http://en.wikipedia.org/wiki/Operational_transformation That would also serve as communication in a small group: http://www.iamthespecialist.com/2014/01/how-to-communicate-in-small-self.html
+
+*(even in always connected world time before 3G activates is too long - I want my app to be always there)*
+
+[29 Jan 2014] Update: https://twitter.com/stefek99/status/428322156884525056 - it seems like Hackpad offers what I've been looking for. Some of the recent examples:
+
+* https://bit.ly/recruitment-hackpad
+* https://bit.ly/africa-hackpad
+* https://bit.ly/hackpad-growth
+
+It seems to me as if GoogleWave was disassembled, code open sourced and many clones has spawned. Too bad that Mozilla Etherpad - https://etherpad.mozilla.org/ - and Etherpad - http://etherpad.org/ - look totally different (not even sure if they are the same)! Hackpad (backed by YCombinator) happens to do this right, onboarding process is smooth and it just works.
+
+Wish I could use MiddleMachine:
+* https://www.facebook.com/middlemachine
+* http://www.middlemachine.com
+* _(still no publicly available version)_
+* _(working on it)_
