@@ -4,9 +4,7 @@
 * [Communication](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#communication)
 * [Knowledge Organisaion](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#knowledge-organisation)
 * [Kind of Random](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#kind-of-random)
-
-
-***
+* [Meta wiki, meta idea](https://github.com/genesisdotre/wikify/wiki/Main-Index-Title-Intro-Start-Here#meta-wiki---meta-idea-how-it-all-started)
 
 #Little Baby Ideas
 
