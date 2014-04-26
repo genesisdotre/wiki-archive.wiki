@@ -61,6 +61,7 @@
 - requirement: no rain
 - safe, reliable economic vehicle for 1 person 
 - related: http://en.wikipedia.org/wiki/Sinclair_C5 + http://www.sinclairzx.com/spec-x-1.html
+- BRAVO! http://www.velocar.fr/
 
 ### Hyper productive workspace
 - I tried hammock (doesn't work)
