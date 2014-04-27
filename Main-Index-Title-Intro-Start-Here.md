@@ -71,6 +71,12 @@
 - LeapMotion, MYO, http://minuum.com/
 - *(days of mouse and keyboard are counted)*
 
+### Context aware FTW
+- by the time I reach my hand to open lid of the laptop it should start booting
+- by the time I approach meeting room the projector should display my slides
+- by the time I mention a 'bbc article about whales' I want this piece of content displayed in front of me
+- are we there yet? (partially I believe)
+
 #Communication
 ### iPhone holder 
 * so the wireless keyboard act as a base
