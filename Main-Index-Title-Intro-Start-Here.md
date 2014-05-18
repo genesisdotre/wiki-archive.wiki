@@ -90,6 +90,11 @@
   - close to work?
   - close to home?
   - close to center?
+- in Krakow, Poland (my hometown) there are two competing vendors who are widely accepted:
+  - http://www.kartabenefit.pl/
+  - http://www.kartamultisport.pl/
+- (not only they are widely accepted but they are very frequent listed as benefits on the job specs)
+- I'm not into fitness / partnerships business, just observing market gap and product that would fit
 
 #Communication
 ### iPhone holder 
