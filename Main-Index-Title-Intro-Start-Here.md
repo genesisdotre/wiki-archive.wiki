@@ -36,6 +36,13 @@
 - Why there are no on-the-spot babysitting services?
 - *(while on holiday I would love to have some actual rest)*
 
+### Family conf
+- http://2014.jsconf.us/ *"Bring your friends and family, make a good time of the event."*
+- https://www.google.com/events/io/help#!/child-care *"We will again offer group child care near Moscone West to conference attendees at no charge. Children ages 6 weeks through 12 years are eligible. When you complete your registration form, please indicate if you’re interested in child care. After you’ve registered, we will contact you to gather more information and provide specific details on child care."*
+- jQueryUK 2014 - so many people raised their hands when T-shirts for kids were distributed from the stage
+- significant part of target audience of tech conferences (mostly male, mostly 25+) have families
+- I'm into event business, just connecting the dots
+
 # Directly related
 ### Vibrating wallet
 - I lost my phone countless times, most recently: just after I got it insured.
@@ -76,6 +83,13 @@
 - by the time I approach meeting room the projector should display my slides
 - by the time I mention a 'bbc article about whales' I want this piece of content displayed in front of me
 - are we there yet? (partially I believe)
+
+### Fitness card for Cambridge UK
+- among other benefits my employer pays 50% of my yearly gym subscription
+- but which gym to choose?
+  - close to work?
+  - close to home?
+  - close to center?
 
 #Communication
 ### iPhone holder 
