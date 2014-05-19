@@ -53,6 +53,7 @@
 - Blood Group, permission to take organs
 - It can be extended for key rings
 - It's already there: http://www.thetileapp.com/ + https://onlycoin.com/ (but I don't need cloud, I need something that will beep / vibrate if things are out of 10m range)
+- Already there, so popular these days: https://www.kickstarter.com/projects/yuansong84/ifind-the-worlds-first-battery-free-item-locating?ref=home_popular (too late to market, sorry)
 
 ### Wedding rings
 - http://nfcring.com/ - it's already happening!
