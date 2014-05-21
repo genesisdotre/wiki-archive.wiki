@@ -40,8 +40,9 @@
 - http://2014.jsconf.us/ *"Bring your friends and family, make a good time of the event."*
 - https://www.google.com/events/io/help#!/child-care *"We will again offer group child care near Moscone West to conference attendees at no charge. Children ages 6 weeks through 12 years are eligible. When you complete your registration form, please indicate if you’re interested in child care. After you’ve registered, we will contact you to gather more information and provide specific details on child care."*
 - jQueryUK 2014 - so many people raised their hands when T-shirts for kids were distributed from the stage
+- http://snowcode.co.uk/ - code as an addition to other activities
 - significant part of target audience of tech conferences (mostly male, mostly 25+) have families
-- I'm into event business, just connecting the dots
+- I'm not into event business, just connecting the dots
 
 # Directly related
 ### Vibrating wallet
