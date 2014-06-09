@@ -44,6 +44,11 @@
 - significant part of target audience of tech conferences (mostly male, mostly 25+) have families
 - I'm not into event business, just connecting the dots
 
+#### Lanzarote
+- http://ch.totalism.org
+- (wish I was on the location to help figure out enterprises like this)
+- http://www.thetechbeach.com/
+
 # Directly related
 ### Vibrating wallet
 - I lost my phone countless times, most recently: just after I got it insured.
