@@ -184,6 +184,14 @@ It's already happening:
 
 ***
 
+# Meta idea - research institute
+* I don't have enough knowledge and understanding of the world
+* My ideas can all be rubbish
+* I'm willing to place 'hedge bets' on various projects
+* Having research institute would be a way to eat a cake and have a cake.
+
+***
+
 # Meta wiki - Meta idea (how it all started)
 
 ### Steve Jobs
