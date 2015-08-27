@@ -1,1 +1,1 @@
-Welcome to the wikify wiki!
+Collection of thoughts and ideas for http://genesis.re
