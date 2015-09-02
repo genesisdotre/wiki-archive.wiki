@@ -1,4 +1,4 @@
-<h3>#genesis on hackint.org: [webirc.hackint.org](https://webirc.hackint.org)/</h3>
+<h3>#genesis on hackint.org: <a href="https://webirc.hackint.org">webirc.hackint.org</a></h3>
 
 Once all the existing member of the channel agree to publish history it will be here
 
