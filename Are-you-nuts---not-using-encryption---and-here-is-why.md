@@ -23,3 +23,12 @@ On top of that - some physical layer of security - https://en.wikipedia.org/wiki
 > These gold deposits were estimated in February 2012 to have a current market value of £156,000,000,000
 
 When I say 'proper infrastructure from the very beginning' I really mean it, I want to do this right.
+
+***
+
+Very recent example. I was using password manager to create **ALL** my passwords, including email. And then, in order to access password manager I need to access my email. YEAH, luckily I was able to reset my email password using my Polish phone... I was travelling then (#cccamp15) and generally it was a hassle that defies the use case.
+
+![](http://i.imgur.com/lXhjGDG.png)
+https://twitter.com/stefek99/status/639197016569028608
+
+## I don't use encryption in a same way I don't use nuclear reactor to put my kettle on
