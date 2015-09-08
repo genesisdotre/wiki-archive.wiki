@@ -4,6 +4,8 @@
 * The knowledge on this page originates from mainstream media. 
 * No idea what is the consensual reality
 
+**UDPATE** - Tue 8 Sep 22:53 - via FB via Klaus via John P Morgan (thanks) - http://www.upworthy.com/trying-to-follow-what-is-going-on-in-syria-and-why-this-comic-will-get-you-there-in-5-minutes
+
 ---
 
 Yesterday I was staying in a hotel. First time in months I have the access to a TV. Once in a while it can a be stunning and entertaining experience... It wasn't the case this time - it was rather worrying and depressing - I've learnt about refugees issue.
