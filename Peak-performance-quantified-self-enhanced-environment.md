@@ -14,8 +14,11 @@ Dave Asprey on London Real: https://youtu.be/zY7m5tYY3Cc?t=21s
 #### 3) Nap taking (as opposed to caffeine fix)
 Instead of constant supply of stimulants to keep awake a short nap would be much more beneficial. Currently there are very few places allowing you to lie down and fall asleep without causing drama. *(using disabled toiled when I was under polyphasic sleep regime)*
 
-#### 4) Nature: plants, waterfall, stream of water
-Plants produce oxygen (see 2). Sounds of nature create a nice alternative to a chatter. I'm pretty sure it's a common practice among companies who appreciate their personnel.
+#### 4) Optimised vegan diet
+It provides clarity for body and mind. During #cccamp15 I was volunteering and had access to the vegan kitchen - [go vegan!](https://github.com/genesisdotre/wiki/wiki/Go-vegan! ) - I've never felt better in my life. Delicious food and energy absorbed by body rather than wasted on digestion... Way to go!
+
+#### 5) Nature: plants, waterfall, stream of water
+Plants produce oxygen (see 2). Sounds of nature create a nice alternative to a chatter. I'm pretty sure it's a common practice among companies who appreciate their personnel. It's so easy and cheap to implement!
 
 ----
 
