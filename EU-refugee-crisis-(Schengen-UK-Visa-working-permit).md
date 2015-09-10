@@ -28,7 +28,21 @@ OK... Not going into much details, the point was: use energy and water from the 
 
 Housing, education, sanitation, medical care... Don't know where to start, don't know what are the basics, don't know what is most required. I think food and water. This is probably the most essential of essentials...
 
+Great interview on London Real with Vinay Gupta - https://www.youtube.com/watch?v=9rys_saLiDA 
+Don't have time to find right fragment but basically there were 6 reasons why people are dying:
+* too cold
+* too hold
+* disease
+* ...
+* ...
+* ...
+
+I agree that we should focus on life-threatening circumstances and only then think about entertainment, culture, education... 
+
 ---
+
+# Content below is no longer relevant
+*(I've never hired in my life and employing people from refugee areas is not worth the effort)*
 
 Yesterday I was staying in a hotel. First time in months I have the access to a TV. Once in a while it can a be stunning and entertaining experience... It wasn't the case this time - it was rather worrying and depressing - I've learnt about refugees issue.
 
