@@ -32,3 +32,9 @@ Very recent example. I was using password manager to create **ALL** my passwords
 https://twitter.com/stefek99/status/639197016569028608
 
 ## I don't use encryption in a same way I don't use nuclear reactor to put my kettle on
+
+***
+
+2-factor auth on Twitter: https://www.reddit.com/r/Twitter/comments/3j6xx6/what_is_the_recovery_procedure_with_2factor/
+
+2-factor auth on LinkedIn: "If you were to loose access to your account and phone, then you would be required to send us a valid government issued ID for further verification."
