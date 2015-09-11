@@ -28,14 +28,16 @@ OK... Not going into much details, the point was: use energy and water from the 
 
 Housing, education, sanitation, medical care... Don't know where to start, don't know what are the basics, don't know what is most required. I think food and water. This is probably the most essential of essentials...
 
-Great interview on London Real with Vinay Gupta - https://www.youtube.com/watch?v=9rys_saLiDA 
+Great interview on London Real with Vinay Gupta - http://re.silience.com/ - London Real -https://www.youtube.com/watch?v=9rys_saLiDA 
+
 Don't have time to find right fragment but basically there were 6 reasons why people are dying:
 * too cold
 * too hold
-* disease
-* ...
-* ...
-* ...
+* injury
+* hunger
+* thirst
+* ilness
+
 
 I agree that we should focus on life-threatening circumstances and only then think about entertainment, culture, education... 
 
