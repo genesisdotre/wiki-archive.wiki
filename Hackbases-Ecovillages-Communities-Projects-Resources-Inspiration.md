@@ -1,3 +1,5 @@
+Initially resources on this page have been posted in the description of the video: https://www.youtube.com/watch?v=HXOXD_V8EYA (_Ministry of Altered States of Consciousness_)
+
 ## EARLY DAYS
 
 * Lemurian Embassy: http://www.lemurianembassy.com/
