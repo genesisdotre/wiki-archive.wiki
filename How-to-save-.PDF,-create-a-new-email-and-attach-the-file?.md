@@ -1,0 +1,25 @@
+Not possible.
+
+I've just wasted 1 hour trying to the simplest thing on Earth:
+1) Save PDF
+2) Create a new email
+3) Attach PDF
+
+(note: attaching link to Google Drive / Dropbox is not an option, actual file in the attachment is required)
+
+First of all - Gmail for iPhone does not have option to save attachments. It has option to save image to camera roll.
+
+Default Mail and iCloud drive...
+
+Laptop at work - corporate policies, cannot access Gmail.
+
+Kiosk at work - can access Gmail, cannot save files.
+
+BrowserStack 
+
+SauceLabs
+
+Impossible... 
+
+It's just like me being in China / other heavily controlled environment... Tools of opression... How to browse internet?
+
