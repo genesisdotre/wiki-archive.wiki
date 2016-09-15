@@ -1,3 +1,5 @@
+# Accessing
+
 Not possible.
 
 I've just wasted 1 hour trying to the simplest thing on Earth:
@@ -22,6 +24,10 @@ SauceLabs
 Impossible... 
 
 It's just like me being in China / other heavily controlled environment... Tools of opression... How to browse internet?
+
+### NoVnc
+
+### Guacamole
 
 # Notes
 julia tourianski
