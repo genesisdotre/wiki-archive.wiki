@@ -55,3 +55,25 @@ https://www.freelancer.com/projects/Linux/Install-VNC-server-Linux-box/#/
 * Jessica Livingston: https://www.youtube.com/watch?v=nFOC-cgIWaY
 * SO: http://stackoverflow.com/questions/234075/what-is-your-best-programmer-joke?page=6&tab=votes#tab-top
 * https://classroom.udacity.com/courses/ud730/lessons/6370362152/concepts/63798118160923
+
+---
+
+Mail linkedIn
+
+Hi 
+
+It's Michal Stefanow: https://MichalStefanow.com
+
+Thank you for reaching out - it's always good to see proactive recruiters.
+
+I can honestly tell you that I'm constantly approached, everyone is hiring... Because of that I decided to become recruiter myself - as a contractor I could go from £300 to £350 then £400 per day (incremental change) but it's not feasible to go 10x :)
+
+Here is a one-pager presenting my core values: https://genesis.re/cruitment
+
+I want to partner with you and provide qualified candidates. I will not compete on LinkedIn for London candidates so what's the downside?
+
+Coming from the position of abundance and sending love and and positive vibes in your direction!
+
+(always here to help you)
+
+Michal
