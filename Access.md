@@ -54,3 +54,4 @@ https://www.freelancer.com/projects/Linux/Install-VNC-server-Linux-box/#/
 
 * Jessica Livingston: https://www.youtube.com/watch?v=nFOC-cgIWaY
 * SO: http://stackoverflow.com/questions/234075/what-is-your-best-programmer-joke?page=6&tab=votes#tab-top
+* https://classroom.udacity.com/courses/ud730/lessons/6370362152/concepts/63798118160923
