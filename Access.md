@@ -15,6 +15,13 @@ Default Mail and iCloud drive...
 
 Laptop at work - corporate policies, cannot access Gmail.
 
+
+---
+
+Freelancer: https://www.freelancer.com/projects/Linux/Install-VNC-server-Linux-box/#/
+
+
+
 Kiosk at work - can access Gmail, cannot save files.
 
 BrowserStack 
