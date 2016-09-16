@@ -14,8 +14,6 @@ First of all - Gmail for iPhone does not have option to save attachments. It has
 Default Mail and iCloud drive...
 
 Laptop at work - corporate policies, cannot access Gmail.
-
-
 ---
 
 Freelancer: https://www.freelancer.com/projects/Linux/Install-VNC-server-Linux-box/#/
@@ -47,3 +45,12 @@ Own proxy server --- LABNOL!
 Outsource programming task - VNC server, startX
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-16-04
+
+https://www.freelancer.com/projects/Linux/Install-VNC-server-Linux-box/#/
+
+---
+
+# Links
+
+* Jessica Livingston: https://www.youtube.com/watch?v=nFOC-cgIWaY
+* SO: http://stackoverflow.com/questions/234075/what-is-your-best-programmer-joke?page=6&tab=votes#tab-top
