@@ -77,3 +77,8 @@ Coming from the position of abundance and sending love and and positive vibes in
 (always here to help you)
 
 Michal
+
+---
+
+
+How many years for mortgage? 3 years --- is it OK
