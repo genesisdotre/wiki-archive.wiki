@@ -104,3 +104,5 @@ Z drugiej strony cos szalonego...
 (nie mysle o pieniadzach, nie rozpamietywuj, jedz po calosci, na pewno sie uda...)
 
 Z Jola bedziesz razem na szponglach!!!! <3
+
+Return biletu... Oraz Hospitality --- to ze sold out... Wiecej rozmawiania... Lepsze decyzje??? Leicester + rezygnacja z pracy + domek... Brak podejmowania decyzji - DEFAULT STATE.
