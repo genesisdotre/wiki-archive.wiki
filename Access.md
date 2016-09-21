@@ -84,3 +84,23 @@ Michal
 How many years for mortgage? 3 years --- is it OK
 
 Galactic Calendar
+
+# Decyzje
+
+I said $280 a on mialm $250...
+
+Przeciez $250 tez by mnie satysfakcjonowalo - co w domku to w domku.
+
+Szef tez pewnie by sie zgodzil.
+
+Hospitality in the park wyprzedane.
+
+Ale przeciez ludzie kupuja bilety --- zawsze sprzedaja, zawsze jest opcja.
+
+Kocham dzieci, a tak malo z nimi czasu... Tesknie...
+
+Z drugiej strony cos szalonego...
+
+(nie mysle o pieniadzach, nie rozpamietywuj, jedz po calosci, na pewno sie uda...)
+
+Z Jola bedziesz razem na szponglach!!!! <3
