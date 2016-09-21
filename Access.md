@@ -106,3 +106,5 @@ Z drugiej strony cos szalonego...
 Z Jola bedziesz razem na szponglach!!!! <3
 
 Return biletu... Oraz Hospitality --- to ze sold out... Wiecej rozmawiania... Lepsze decyzje??? Leicester + rezygnacja z pracy + domek... Brak podejmowania decyzji - DEFAULT STATE.
+
+Jabane tabletki! 250 vs 280 --- sluchaj serca... Ale zycie jest dlugie, nie ma co rozpaczac, kazda opcja jest dobra!
