@@ -135,3 +135,5 @@ http://democracy.islington.gov.uk/documents/s2936/Fabric.pdf
 http://www.vice.com/en_uk/read/who-is-going-to-definitely-win-the-apprentice-this-year-a-scientific-analysis
 
 http://designsciencelab.com/resources/OperatingManual_BF.pdf
+
+https://www.indiehackers.com/businesses
