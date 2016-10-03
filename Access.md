@@ -157,3 +157,10 @@ Cool story to tell to explain why reaching out to investors.
 ----
 
 A friend of mine: http://www.shropshirestar.com/news/crime/2013/03/19/telford-black-dragon-hacker-matthew-beddoes-jailed-over-7m-plot/
+
+-------
+
+Divert people from criminal justice system
+https://youtu.be/855Am6ovK7s?t=52m
+
+Ending private prison system
