@@ -137,3 +137,23 @@ http://www.vice.com/en_uk/read/who-is-going-to-definitely-win-the-apprentice-thi
 http://designsciencelab.com/resources/OperatingManual_BF.pdf
 
 https://www.indiehackers.com/businesses
+
+
+---
+
+Oregon Benefit Corporation
+
+https://en.wikipedia.org/wiki/Financial_Development_Index
+
+Hong Kong - have the option - work with legislateurs - make a media case:
+
+"$2m investment going via Hong Kong because banks are refusing to fund promising line of business"
+
+Obstacle is the way, turn problem into solution.
+
+Cool story to tell to explain why reaching out to investors.
+
+
+----
+
+A friend of mine: http://www.shropshirestar.com/news/crime/2013/03/19/telford-black-dragon-hacker-matthew-beddoes-jailed-over-7m-plot/
