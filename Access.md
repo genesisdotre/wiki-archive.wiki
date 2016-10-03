@@ -235,3 +235,73 @@ ___
 ```
 "AngularJS applications cannot be nested within each other."
 http://stackoverflow.com/a/22548754/775359
+
+---
+
+```
+<html>
+<head>
+	<title>Parent and Nested ng-app</title>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+	<script src="https://unpkg.com/angular@1.5.8/angular.js"></script>
+	<script src="https://unpkg.com/angular-ui-router@0.3.1/release/angular-ui-router.js"></script>
+	<style>.active { color: red; font-weight: bolder; }</style>
+</head>
+<body ng-app="ParentApp" ng-controller="ParentCtrl">
+	
+	{{ parentMessage }}
+	
+	<div id="NestedApp"></div>
+		
+	<script>
+		var parentApp = angular.module("ParentApp", []);
+		parentApp.controller("ParentCtrl", function($scope) {
+			$scope.nestedMessage = "Message from parent!"
+		});
+	</script>
+	
+	<script>
+		var template = 	'<span id="NestedApp" ng-app="NestedApp">                                '+
+						'	<h1>Reg App</h1>                                                     '+
+						'	<div ng-controller="NestedCtrl">                                     '+
+						'		{{ nestedMessage }}                                              '+
+						'		<a ui-sref="hello" ui-sref-active="active">Hello</a>             '+
+						'		<a ui-sref="about" ui-sref-active="active">About</a>             '+
+						'		<ui-view></ui-view>                                              '+
+						'	</div>                                                               '+
+						'</span>                                                                 ';
+		
+	
+		var nestedApp = angular.module("NestedApp", ["ui.router"])
+		
+		nestedApp.config(function($stateProvider) {
+		  var helloState = {
+		    name: 'hello',
+		    url: '/hello',
+		    template: '<h3>hello world!</h3>'
+		  }
+		
+		  var aboutState = {
+		    name: 'about',
+		    url: '/about',
+		    template: '<h3>Its the UI-Router hello world app!</h3>'
+		  }
+		
+		  $stateProvider.state(helloState);
+		  $stateProvider.state(aboutState);
+		});
+			
+		nestedApp.controller("NestedCtrl", function($scope) {
+			$scope.nestedMessage = "Message from nested app"
+		});
+		
+		angular.bootstrap(document.getElementById("NestedApp"), ['NestedApp']);
+	</script>
+	
+</body>
+</html>
+```
+
+https://docs.angularjs.org/guide/bootstrap
+https://docs.angularjs.org/api/ng/function/angular.bootstrap
