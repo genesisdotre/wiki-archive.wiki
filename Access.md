@@ -1,3 +1,9 @@
+# Stripe
+
+* Kalzumeus
+* https://rethinkdb.com/blog/rethinkdb-shutdown/
+I'm your big fan!
+
 # Accessing
 
 Not possible.
