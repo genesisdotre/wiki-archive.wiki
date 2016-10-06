@@ -2,6 +2,7 @@
 
 * Kalzumeus
 * https://rethinkdb.com/blog/rethinkdb-shutdown/
+* Apply as team
 I'm your big fan!
 
 # Accessing
