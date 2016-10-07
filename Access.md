@@ -11,7 +11,8 @@ http://www.rightmove.co.uk/commercial-property-for-sale/property-62327189.html
 # Service workers - not widely supported, not on Mobile Safari
 Need to use app cache: https://www.html5rocks.com/en/tutorials/appcache/beginner/
 
-
+# Freelancer
+https://github.com/trinketmage/three.js-vr-hud/issues/2
 
 
 # Accessing
