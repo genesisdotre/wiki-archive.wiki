@@ -5,10 +5,11 @@
 * Apply as team
 I'm your big fan!
 
-Lake + Land
+# Lake + Land + Island
 http://www.rightmove.co.uk/commercial-property-for-sale/property-62327189.html
 
-https://www.youtube.com/watch?v=m7lBvN80JaQ
+# Service workers - not widely supported, not on Mobile Safari
+Need to use app cache...
 
 
 # Accessing
