@@ -95,6 +95,7 @@ Solid foundation first - ensuring everything is legal - everything is in impecca
 
 (i value my sleep a lot)
 
+Ps. My mum, aunt and niece are all accountants - if you want to know more about keeping your books in Poland - let m know...
 
 # Stripe
 
