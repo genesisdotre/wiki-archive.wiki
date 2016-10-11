@@ -7,6 +7,9 @@ Read some books:
 
 I'm not good with saving money.
 Single income. Family of four. London, UK.
+Investing in education, experiences, and failed experience of running own business.
+Lessons learnt, now recovering,  cultivating prosperous mindset all day every days.
+
 
 When I first started contracting at £300 day rate - I started to have less frugal more lavish lifestyle - any expense below £10 was on autopilot - I don't want to think:
 * 0.5l mineral wated for £0.69
@@ -40,18 +43,21 @@ I would like to have company:
 * HackerYoga
 * NRG SRC
 * RNC SNC
+* Future Parents training institute - hosting 
 
 (Jason mentioned love for 4 letter domains, now we have 2016 so I'm thinking about 6 letter domains are still good, especially when they mean something)
 
 
 ### FUND
-* Jaya - cannabis
-* Future Thinkers
+* Jaya - $2.4 cannabis
+* Future Thinkers - 1 euro plovdiv
 * Vinay
 * Yoga Connects
 * MGB
 * Urban Shamans + Urban Avatars
 * Ela Madej
+* BM - 7.5m
+* Booom
 
 ### Mentors
 * Bryan Johnson
@@ -64,10 +70,30 @@ I would like to have company:
 
 Mars Karma
 Estonia - E-Residency
-Off shore banking
+Bitcoin card
+Mondo card
+
+Off shore banking - souverign man
+Precious metals
 
 Money.StackExchange - Transfer Balance - Credit Score - Not buy a house - but owning a house is an 
 
+FEE Salary Renumeration
+
+£100-200 for the straightening my taxes and initial adivce and expertise
+Long term: becoming part of the company. 
+
+You'll be responsible for structuring the deals and seizing opportunities.
+
+I'm pretty sure there are instances when inefficient organisations need to "burn cash", otherwise budget for next fiscal year gets slashed.
+Same "crazy" situations where someone was charged tax for donating free food to charity... Knowing exactly what is the law, pushing the limits, setting the precedent and make it our tagline (badge of honours). Or fly under the radar if that is more beneficial in the run
+
+I want someone aligned and motivated.
+Someone who gets it.
+Somone who is willing to go 10x in much shorter amount of time.
+Solid foundation first - ensuring everything is legal - everything is in impeccable order.
+
+(i value my sleep a lot)
 
 
 # Stripe
