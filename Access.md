@@ -1,3 +1,33 @@
+# Looking for creative accountant and financial fiduciary
+
+Read some books:
+* Tony Robbins
+* Kiyosaki
+* Compound Interest
+
+I'm not good with saving money.
+Single income. Family of four. London, UK.
+
+When I first started contracting at £300 day rate
+
+
+1. I'm honest and hardworking guy.
+
+2. In the past I've worked with a firm - very poor experience
+
+3. Now I'm working with an exceptional girl (ask me for referral) but she is in the process of passing through the last exams and technically speaking she is not yet fully authorized.
+
+My taxes are in disarray
+
+Example 1:
+
+
+I would 
+
+
+
+
+
 # Stripe
 
 * Kalzumeus
