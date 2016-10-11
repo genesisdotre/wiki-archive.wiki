@@ -8,7 +8,16 @@ Read some books:
 I'm not good with saving money.
 Single income. Family of four. London, UK.
 
-When I first started contracting at £300 day rate
+When I first started contracting at £300 day rate - I started to have less frugal more lavish lifestyle - any expense below £10 was on autopilot - I don't want to think:
+* 0.5l mineral wated for £0.69
+* 0.75l for £0.99
+
+Choosing convenience, not taxing my brain.
+
+
+In 5 years I've managed to go 10x while having 2 kids and intermittent difficulties in the relationship 
+
+As we approahing
 
 
 1. I'm honest and hardworking guy.
@@ -17,14 +26,47 @@ When I first started contracting at £300 day rate
 
 3. Now I'm working with an exceptional girl (ask me for referral) but she is in the process of passing through the last exams and technically speaking she is not yet fully authorized.
 
-My taxes are in disarray
-
-Example 1:
 
 
-I would 
+My taxes are in disarray. I didn't submit my personal tax return - I need to resolve it with HMRC - I'm prepared to pay fees and interest - and honestly apologise to them.
+
+That leaves me in an interesting position:
+* pay less taxes to have more cash in hand
+* pay more taxes to have higher income and higher borrowing ability
+
+It's probably one of the very few examples when paying more taxes is actually beneficial.
+
+I would like to have company:
+* HackerYoga
+* NRG SRC
+* RNC SNC
+
+(Jason mentioned love for 4 letter domains, now we have 2016 so I'm thinking about 6 letter domains are still good, especially when they mean something)
 
 
+### FUND
+* Jaya - cannabis
+* Future Thinkers
+* Vinay
+* Yoga Connects
+* MGB
+* Urban Shamans + Urban Avatars
+* Ela Madej
+
+### Mentors
+* Bryan Johnson
+* Sam Altman
+* Elon Musk
+* Peter Thiel
+
+
+###
+
+Mars Karma
+Estonia - E-Residency
+Off shore banking
+
+Money.StackExchange - Transfer Balance - Credit Score - Not buy a house - but owning a house is an 
 
 
 
