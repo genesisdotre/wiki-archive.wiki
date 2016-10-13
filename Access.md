@@ -1,5 +1,7 @@
 # Looking for creative accountant and financial fiduciary
 
+http://workinstartups.com/companyjobs/view/id/50749
+
 Read some books:
 * Tony Robbins
 * Kiyosaki
