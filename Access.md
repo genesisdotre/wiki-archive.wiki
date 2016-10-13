@@ -22,10 +22,15 @@ Instead of sending military, missiles, drones to middle east we call for substan
 
 marshall plan
 
-*education
+* education
 * clean energy
 * agriculture
 
+Global cirriculum:
+* love, respect,
+* sales, negotiation
+* communiation, relationhips
+* religions --- fundamentally same (peace)
 
 
 # Looking for creative accountant and financial fiduciary
