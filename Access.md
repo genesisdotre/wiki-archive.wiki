@@ -1,5 +1,7 @@
 https://www.wikileaks.org/podesta-emails/emailid/1766
 
+http://startups.stackexchange.com/questions/1312/methods-for-choosing-a-business-name#new-answer
+
 CURRENT STATE
 
 
