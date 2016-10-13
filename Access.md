@@ -1,3 +1,33 @@
+CURRENT STATE
+
+Age of knowing
+
+Bush Nazis
+Building 7
+Exxon Climate Change
+Sugar Industry
+Private prison system and kids for cash
+War on drugs
+Dependency on oil
+$600m in media propaganda
+
+
+^^^ Do your own research, we cannot tell what to think
+
+The main point is - we live in information age - information is freely avaiable - communication is freely availalble - financing education
+
+And we don't have to fight over the piece of rock on a desert.
+
+Instead of sending military, missiles, drones to middle east we call for substantial revitalisatoin 
+
+marshall plan
+
+*education
+* clean energy
+* agriculture
+
+
+
 # Looking for creative accountant and financial fiduciary
 
 http://workinstartups.com/companyjobs/view/id/50749
