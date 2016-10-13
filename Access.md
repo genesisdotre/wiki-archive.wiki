@@ -1,5 +1,10 @@
 CURRENT STATE
 
+
+Disclaimer: spirituality, consciousness, frequency, vibration, new age === POTENTIALLY YES.
+
+Some people say I'm alien, when asked "what I do" I say "transgressing hyperdimensional universe", I'm infinite 
+
 Age of knowing
 
 Bush Nazis
@@ -31,6 +36,26 @@ Global cirriculum:
 * sales, negotiation
 * communiation, relationhips
 * religions --- fundamentally same (peace)
+
+Agriculture, Plants, Health, Activity, Collaboration Languages Programming.
+
+Basic cirriculum - Foundation - Common ground - then we will allow children naturally grow and develop their talents.
+
+New models of extended families and communities - cohousing co-living.
+
+No every household needs to have lawnmowers.
+
+Community sheds.
+
+Theft - well... Even if it happens... IP Wifi Bluetooth, RFID, internet of things, smart things. TODO: Implement this project in Londno.
+
+As we start developin
+* global education cirriculum
+* teach children love, respect, communication
+* businesses in education transportation clean eenergy agriculture will prosper
+* we will start using technology more efficiently 
+* restore community model
+
 
 
 # Looking for creative accountant and financial fiduciary
