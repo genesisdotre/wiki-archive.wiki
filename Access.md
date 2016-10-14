@@ -1,3 +1,7 @@
+http://spectrum.ieee.org/automaton/robotics/humanoids/this-robot-can-do-more-pushups-because-it-sweats
+
+* CBD
+
 * Research obrazkow
 
 * LinkedIn profile
