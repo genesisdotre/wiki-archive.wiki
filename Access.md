@@ -1,3 +1,14 @@
+* Research obrazkow
+
+* LinkedIn profile
+
+- fake name generator
+- email account
+- LinkedIn Trial recruitment
+- my own email addrss
+
+----
+
 https://www.wikileaks.org/podesta-emails/emailid/1766
 
 http://startups.stackexchange.com/questions/1312/methods-for-choosing-a-business-name#new-answer
