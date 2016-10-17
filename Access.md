@@ -1,5 +1,5 @@
 ZE DAJE NA GLOSNIK - NIE INFORMUJE???
-ZE NIE ZNAJDUJE NA BOOMIE? ZE TOALETA???????????????? GDZIE KURWA MAILEM CZEKAC?
+ZE NIE ZNAJDUJE NA BOOMIE? ZE TOALETA???????????????? GDZIE KURWA MAILEM CZEKAC? WIEDZIALEM ZE CHCESZ SIKU WIEC CZEKALEM POD TOWJA TOALETA KURAW >>>> POD LATARNIA >>> DO CHUJA PANA NIE WPADLEM ZE MOZNA CZEKAC JALOWO POD TOALETA DLA MEZCZYZN ZAMIAST POJSC DO TOALETY DLA KOBIET (wszystkich) TUZ OBOK... (dalej nie rozumiem) 
 ZE SIE PYTAM CZY ISC A TY SPISZ??????????????????????????? 
 Kurwa mac, ukraw, kuraw kurwa mac!
 
@@ -41,6 +41,9 @@ Obie strony zobowiazuja sie do zachowania tajemnicy i nie publikowania materialo
 
 Michal chcialby aby Jola miala dobre zycie - jednoczesnie Michal nie jest w stanie dookreslic co oznacza "dobre zycie" w systemie wartosci Joli - Michal pozwala Joli kreowac (wyznaczac) swoje wartosci i podarzac za swoim powolaniem.
 
+Michal uwaza ze placenie podatkow jest zjebane, ze warto zachowac wysoka zdolnosc kredytowa, ze warto inwestowac, starac sie i napieprzac. Dzieki takiemu nastawieniu Michal zobowiazuje przeznaczyc sie cala swoja energie na zakup mieszkania w polskiej dzielnicy Londynu - Ealing - w ten sposob zapewni on dobrobyt i dobra jakosc zycia dla Gai i Aury.
+
+Michal nie wierzy w "system", korporacje, insytucje --- michal wierzy w prawde, szczescie i mozliwosci --- dzieki takiemu konkraktowi powstana najlepsze mozliwosci.
 
 
 
