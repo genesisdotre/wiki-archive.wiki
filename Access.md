@@ -1,14 +1,23 @@
+ZE DAJE NA GLOSNIK - NIE INFORMUJE???
+ZE NIE ZNAJDUJE NA BOOMIE? ZE TOALETA???????????????? GDZIE KURWA MAILEM CZEKAC?
+ZE SIE PYTAM CZY ISC A TY SPISZ??????????????????????????? 
+Kurwa mac, ukraw, kuraw kurwa mac!
+
+Tak sie kurwa nie da zyc ---->  SAMOBOJSTWO nie jest opcja ---> 30 lat jeszcze duzo zycia!
+
 SYMULACJA:
 
 1) Razem
 Czy mi sie oplaca?
 Czy jest postep?
+Jak duzo tego cierpienia?
+"jeszcze na chwile" --- ile kurwa mozna dluzej wytrzymac w tym zyciu????/?????/???
 
 2) Osobno
 Koszt dla Joli
 Koszt dla dzieci
-
-3) "jeszcze na chwile" --- ile kurwa mozna dluzej wytrzymac w tym zyciu????/?????/???
+koszt dla mnie
+Koszt dla planety
 
 (problem w tym ze nie ufam tej osobie i nie oplaca mi sie komunikowac swoich intencji. Jak napisac tak zeby nie napisac? komu zaufac i jak to rozegrac?)
 
@@ -26,9 +35,11 @@ Michal bierze odpowiedzialnosc finansowa za dzieci - zobowiazuje sie do placenia
 
 (Michalowi oplaca sie zarabiac duzo, Michal chce placic na dzieci, Michalowi oplaca sie aby dzieci mialy dobre zycie)
 
-Michal oczekuje zaprzestania mowienia ze jest chory psychicznie.
+Michal oczekuje (domaga sie) zaprzestania mowienia ze jest chory psychicznie.
 
-Obie strony zobowiazuja sie do zachowania tajemnicy i nie publikowania materialow dotyczacych ich malzenstwa.
+Obie strony zobowiazuja sie do zachowania tajemnicy i nie publikowania materialow dotyczacych ich okolicznosci malzenstwa.
+
+Michal chcialby aby Jola miala dobre zycie - jednoczesnie Michal nie jest w stanie dookreslic co oznacza "dobre zycie" w systemie wartosci Joli - Michal pozwala Joli kreowac (wyznaczac) swoje wartosci i podarzac za swoim powolaniem.
 
 
 
