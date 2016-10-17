@@ -1,3 +1,24 @@
+PREAMBLE:
+
+Celem naszego zycia jest szczescie, pokoj i dobrobyt.
+
+Wierzymy w swiat w ktorym mozliwa jest harmonia, szczescie, pokoj i dobrobyt.
+
+W obecnym stanie nie jest mozliwe - istnieja fundamentalne, drastyczne, radykalne roznice w sposobie myslenia, motywacji i komunikowania.
+
+Za porozumieniem stron decydujemy sie na rozwod:
+
+Michal bierze odpowiedzialnosc finansowa za dzieci - zobowiazuje sie do placenia comiesiecznej kwoty w wysokosci 20% swoich dochodow.
+
+(Michalowi oplaca sie zarabiac duzo, Michal chce placic na dzieci, Michalowi oplaca sie aby dzieci mialy dobre zycie)
+
+Michal oczekuje zaprzestania mowienia ze jest chory psychicznie.
+
+Obie strony zobowiazuja sie do zachowania tajemnicy i nie publikowania materialow dotyczacych ich malzenstwa.
+
+
+
+
 http://spectrum.ieee.org/automaton/robotics/humanoids/this-robot-can-do-more-pushups-because-it-sweats
 
 * CBD
