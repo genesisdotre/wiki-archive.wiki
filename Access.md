@@ -1,3 +1,17 @@
+SYMULACJA:
+
+1) Razem
+Czy mi sie oplaca?
+Czy jest postep?
+
+2) Osobno
+Koszt dla Joli
+Koszt dla dzieci
+
+3) "jeszcze na chwile" --- ile kurwa mozna dluzej wytrzymac w tym zyciu????/?????/???
+
+(problem w tym ze nie ufam tej osobie i nie oplaca mi sie komunikowac swoich intencji. Jak napisac tak zeby nie napisac? komu zaufac i jak to rozegrac?)
+
 PREAMBLE:
 
 Celem naszego zycia jest szczescie, pokoj i dobrobyt.
