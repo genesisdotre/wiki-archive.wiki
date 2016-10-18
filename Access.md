@@ -1,1 +1,0 @@
-* http://www.seattletimes.com/business/microsoft/despite-its-100b-cash-pile-microsoft-wants-loan-to-buy-linkedin/
