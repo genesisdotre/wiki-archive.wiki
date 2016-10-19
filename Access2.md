@@ -1,5 +1,7 @@
 * http://www.seattletimes.com/business/microsoft/despite-its-100b-cash-pile-microsoft-wants-loan-to-buy-linkedin/
 
+* https://raw.githubusercontent.com/genesisdotre/cccamp15-photos/373c21dd96dcffecd991b8fcb6eaea4a889caa12/IMG_4171.png
+
 # 100 projektow
 500 startups.
 
