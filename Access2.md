@@ -1,10 +1,12 @@
 * http://www.seattletimes.com/business/microsoft/despite-its-100b-cash-pile-microsoft-wants-loan-to-buy-linkedin/
 
+Ownership of 8CS
+
 * https://raw.githubusercontent.com/genesisdotre/cccamp15-photos/373c21dd96dcffecd991b8fcb6eaea4a889caa12/IMG_4171.png
 
 http://harpers.org/wp-content/uploads/HarpersMagazine-1998-01-0059425.pdf
 
-http://flexboxfroggy.com/
+http://www.citylab.com/design/2016/10/san-francisco-cities-skylines-mod/505265/
 
 # 100 projektow
 500 startups.
