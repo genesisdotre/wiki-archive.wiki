@@ -1,3 +1,5 @@
+* https://zapier.cachefly.net/storage/learn_ebooks/e4fbeb81f76c0c13b589cd390cb6420b.pdf
+
 * http://www.seattletimes.com/business/microsoft/despite-its-100b-cash-pile-microsoft-wants-loan-to-buy-linkedin/
 
 Ownership of 8CS
