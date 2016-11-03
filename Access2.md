@@ -1,3 +1,5 @@
+* https://www.youtube.com/watch?v=_y8YApEogtU
+
 * https://zapier.cachefly.net/storage/learn_ebooks/e4fbeb81f76c0c13b589cd390cb6420b.pdf
 
 * https://news.ycombinator.com/item?id=12843939 --- crowdfunding
