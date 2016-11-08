@@ -1,3 +1,46 @@
+REALITY CHECK - how the world works
+
+
+Standing Rock?
+Why protest now
+Why not protest when the permission was granted?
+
+It's a massive project across several states. Don't tell me you've learnt about it only after the heavy machinery arrived?
+
+If the permission was granted illegally - job done - game over - investigate what was the process, challenge in court any technicality.
+
+I need reality check - what is the truth? Because my media have too much activism involved and too little evil corps.
+
+BTW... I'm not against DAPL, I'm against oil drilling in general.
+
+https://www.google.co.uk/#q=standing%20rock%20police%20quit
+
+Dubai?
+You have a lot of sun.
+Sun energy is cheaper than coal.
+Coal is not cool (fossil fuels, CO2)
+Why are you building coal for $1.5b?
+
+It doesn't make any sense at all to me.
+
+Refugees?
+Polical
+Environmental
+People will migrate access to water
+
+I would like to suggest assymilating refugges - they are risk-taking entrepreneurs - with a tiny bit of support they will become leaders of communities.
+
+
+Warka Tower?
+
+I'm not supporting refugees.
+I'm supporting reversing climate change.
+
+I'm not stopping oil drilling.
+I'm supporting hemp as the replacement for oil.
+
+EFFECTIVE ALTRUSISM
+
 * https://www.residentadvisor.net/news.aspx?id=33329 --- BLOC
 
 * https://www.youtube.com/watch?v=_y8YApEogtU ---- success london
