@@ -33,11 +33,25 @@ I would like to suggest assymilating refugges - they are risk-taking entrepreneu
 
 Warka Tower?
 
+BIG MONEY
+
+Microsoft
+
+HSBC 8CS
+
+Build home and sell it not once buy twice.
+
+Just like this guy ---> https://en.wikipedia.org/wiki/Victor_Lustig#Eiffel_Tower_scam
+
 I'm not supporting refugees.
 I'm supporting reversing climate change.
 
 I'm not stopping oil drilling.
 I'm supporting hemp as the replacement for oil.
+
+I acknowledge my lack of understanding, I appeal to common sense and critical thinking.
+
+Think for yourself.
 
 EFFECTIVE ALTRUSISM
 
