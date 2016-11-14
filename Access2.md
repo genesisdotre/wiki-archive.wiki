@@ -2,6 +2,8 @@
 
 TED --> Jamie Oliver
 
+https://support.apple.com/en-gb/HT201236 - mac shortcuts
+
 https://www.media.mit.edu/events/forbidden/overview
 
 https://online.hmrc.gov.uk/shortforms/form/SA1
