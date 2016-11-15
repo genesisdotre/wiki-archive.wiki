@@ -1,3 +1,5 @@
+SF --> http://99percentinvisible.org/article/guerrilla-bike-lanes-san-francisco-makes-illicit-infrastructure-permanent/
+
 3:40 ---> Sacca --> https://www.youtube.com/watch?v=RskzYHPlh5U
 
 TED --> Jamie Oliver
