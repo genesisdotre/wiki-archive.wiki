@@ -10,6 +10,8 @@ http://relocateme.eu/blog/it-talent-support-in-relocation-to-the-uk/
 
 *show me love, one night affairs.
 
+https://play.spotify.com/search/calvin%20florence --- 1 minute --- BOOOOOOOMM!M!!M!M!!M!M!M!
+
 ---
 
 https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel
