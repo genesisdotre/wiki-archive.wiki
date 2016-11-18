@@ -9,3 +9,9 @@ http://relocateme.eu/blog/life-hacks-for-software-developers-how-to-find-a-job-w
 http://relocateme.eu/blog/it-talent-support-in-relocation-to-the-uk/
 
 *show me love, one night affairs.
+
+---
+
+https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel
+
+While awaiting a ruling on his legal appeal and still protesting SocGen's stance in his case, Kerviel met with Pope Francis in Rome and undertook a pilgrimage from Rome to Paris against the "tyranny of the markets"
