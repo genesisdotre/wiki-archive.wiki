@@ -1,3 +1,9 @@
+https://en.wikipedia.org/wiki/Battle_of_Mosul_(2016) ---> War on Drugs
+
+http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-war-blacks-hippie/ --->
+
+"""" "You understand what I'm saying? We knew we couldn't make it illegal to be either against the war or black, but by getting the public to associate the hippies with marijuana and blacks with heroin. And then criminalizing both heavily, we could disrupt those communities," Ehrlichman said. "We could arrest their leaders. raid their homes, break up their meetings, and vilify them night after night on the evening news. Did we know we were lying about the drugs? Of course we did." """"
+
 http://airshipdaily.com/eat-prey-drug-the-hollow-earth
 
 Tallest structure in the world.
