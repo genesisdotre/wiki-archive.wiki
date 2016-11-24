@@ -1,3 +1,5 @@
+Collectively raising vibration of the planet.
+
 http://www.meetup.com/London-Parent-Tech-meetup/members/
 
 Psychedelic Supper - Brighton
