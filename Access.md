@@ -1,3 +1,7 @@
+http://www.meetup.com/London-Parent-Tech-meetup/members/
+
+Psychedelic Supper - Brighton
+
 https://en.wikipedia.org/wiki/Battle_of_Mosul_(2016) ---> War on Drugs
 
 http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-war-blacks-hippie/ --->
