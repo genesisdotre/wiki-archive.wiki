@@ -1,23 +1,4 @@
-Przepraszam kurwa, czy pan do konca uchujal?
-
-Jezeli chciales mnie wkurwic - brawo - swietnie sie udalo.
-
-Jak mozna myslec o sprzedazy telefonu?
-
-1) kilka godzin na backup
-2) sprzedaz (ktos ma zysk)
-3) kupno taniego (ktos ma zysk)
-4) kilka godzin na konfiguracje
-
-"Kilka godzin" to pojecie umowne, mozna zrobic szybko, mozna zrobic szybciej. Mi by na pewno nie chcialo konfigurowac sie 2-factor-authentication, logowac wszedzie... Nie wiem ile pieniedzy chcesz z tego "wyekstrahowac"...
-
-Moje fakty:
-- Poprosiles o £49 za zalozenie firmy wiec dalem £98 zeby bylo na dwie (albo na drobne wydatki)
-- Poprosiles o £500 na laptopa wiec dalem £666.66 rowniez z intencja zebys mial na rozne wydatki
-
-
-
-
+http://meetup.com/voicehacker/
 
 Collectively raising vibration of the planet.
 
