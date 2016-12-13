@@ -1,3 +1,5 @@
+http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
+
 https://github.com/spite/THREE.CubemapToEquirectangular - WOW
 
 http://www.metoffice.gov.uk/climate/uk/regional-climates/wl#temperature
