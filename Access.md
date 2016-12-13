@@ -1,5 +1,7 @@
 http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
 
+http://www.ebay.co.uk/itm/Girl-tech-im-me-wireless-instant-messaging-system-/122266047311?hash=item1c779fd34f:g:LxEAAOSwiDFYRGWP
+
 http://isap.sejm.gov.pl/Download;jsessionid=F14D65375D334F3A70C9EE8F0CBB8EE3?id=WDU20051791485&type=3
 
 https://github.com/spite/THREE.CubemapToEquirectangular - WOW
