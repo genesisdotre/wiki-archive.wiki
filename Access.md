@@ -1,5 +1,7 @@
 http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
 
+http://isap.sejm.gov.pl/Download;jsessionid=F14D65375D334F3A70C9EE8F0CBB8EE3?id=WDU20051791485&type=3
+
 https://github.com/spite/THREE.CubemapToEquirectangular - WOW
 
 http://www.metoffice.gov.uk/climate/uk/regional-climates/wl#temperature
