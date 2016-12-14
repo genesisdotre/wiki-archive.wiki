@@ -5,7 +5,20 @@ In the past 5 years I went 10x - that included living in a foreign country, havi
 Now kids are growing older (4.5 and 2 as of now) and becoming more independent - I can do more stuff with them - I have more time, more energy - in other words I'm becoming younger.
 
 I know I should be saving.
-In fact I hate spending money.
+In fact I dislike spending money.
+
+To the point where:
+* I spend: I feel bad
+* I don't spend: I feel bad
+
+I need to heal my relationship.
+
+
+*****
+
+
+
+
 
 http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
 
