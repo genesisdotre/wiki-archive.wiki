@@ -1,3 +1,12 @@
+I would like to heal my relationship with money.
+
+In the past 5 years I went 10x - that included living in a foreign country, having 2 kids without support from family, and multiple / ongoing difficulties with my wife - there was a 12 month period when we didn't live together.
+
+Now kids are growing older (4.5 and 2 as of now) and becoming more independent - I can do more stuff with them - I have more time, more energy - in other words I'm becoming younger.
+
+I know I should be saving.
+In fact I hate spending money.
+
 http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
 
 http://www.ebay.co.uk/itm/Girl-tech-im-me-wireless-instant-messaging-system-/122266047311?hash=item1c779fd34f:g:LxEAAOSwiDFYRGWP
