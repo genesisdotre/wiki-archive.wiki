@@ -1,3 +1,5 @@
+https://news.ycombinator.com/item?id=13150785
+
 I would like to heal my relationship with money.
 
 In the past 5 years I went 10x - that included living in a foreign country, having 2 kids without support from family, and multiple / ongoing difficulties with my wife - there was a 12 month period when we didn't live together.
