@@ -1,3 +1,5 @@
+https://medium.com/@sparkszilla/all-the-public-startup-pitch-decks-in-one-place-7d3ddff33bdc#.6sb0dy6na
+
 https://github.com/AstralDynamics/AstralDynamics.github.io/blob/master/_posts/16-03-18-asian-winter.md
 
 https://www.gov.uk/government/organisations/hm-revenue-customs/contact/corporation-tax-enquiries
