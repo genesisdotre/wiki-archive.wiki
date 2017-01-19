@@ -1,3 +1,48 @@
+
+We create new laws and legal systems.
+
+We can make agreement in Google Doc that will be legally binding, and navigate "default" legal system as appriopriate.
+
+Michal: I'm here to actually make a difference.
+My current job pays very well, this is probably my biggest downside (lost income) Another thing about my job - 9-5 in reptilian environment. Health (both physical and mental is suffering)
+
+
+To ensure long term prosperity I require 20% ownership stake.
+
+I can accept more - if you want to award me more equity I'll accept it.
+
+I appreciate that you own the chapel and have a lot of experience running the company - chapel is your home - you should remain the "boss".
+
+
+I highly value transparency - I'm okay to make our arrangement part of our open culture.
+
+I'm also very okay to award small portions of equity to various contributors / supporters / backers.
+
+This could become our biggest edge - new models of ownership and governance.
+
+
+I see awarding equity as a way of incentivising and motivating.
+
+Hacker News --- share options are worthless.
+
+
+Standard vesting period: 4 years with the cliff: completetion of the Kicstarter campaign.
+
+I started workign on the chapel in Xmas 2016 - visit in the chapel, website.
+
+
+
+
+For Liam: I also suggest vesting period for you. If you decide to leave to India in a few months your equity should be adjusted accordingly.
+
+I want to be in this project with you. If you were to leave --- I'd be lost --- or maybe there will be so many people / guests / visitors / scientists
+
+
+
+UPSIDE:
+
+Reinvest as much as possible.
+
 https://medium.com/@sparkszilla/all-the-public-startup-pitch-decks-in-one-place-7d3ddff33bdc#.6sb0dy6na
 
 https://github.com/AstralDynamics/AstralDynamics.github.io/blob/master/_posts/16-03-18-asian-winter.md
