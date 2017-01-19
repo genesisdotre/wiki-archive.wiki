@@ -1,3 +1,9 @@
+Why is it important to me?
+
+I'll apply my talent, energy, skills --- if I'm getting paid 100k a year, it means that I provide 200k to the company I'm workign for
+
+I raelly need to release my time and energy so that I can engage in super-productive acitvities.
+
 
 We create new laws and legal systems.
 
