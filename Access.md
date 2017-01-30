@@ -1,3 +1,20 @@
+1. Media coverage worthL: Sun + Times + Times
+
+2. Guaranteed wikipedia entry.
+
+3. Hyperloop research facility.
+
+4. Business plan including school of a modern reneissance
+
+Ballpark figure: $1m = £750k
+
+Asking price is £550k
+
+Pretty sure it should be possible to negotiate to £500k. 
+
+£200k for refurbishment and £50 working, operational capital.
+
+
 Why is it important to me?
 
 https://news.ycombinator.com/item?id=13426494
