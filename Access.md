@@ -1,5 +1,29 @@
 We have a big plan - https://seafort.us - the island is for sale and we are trying to raise the money.
 
+In order to do that we want to present a vision that is BIG, futuristic, audacious - something out of this world - sky is the limit!
+
+We would like to create a stunning visualization to obtain the funding.
+
+Ideas:
+- Crystal pyramid on top
+- Helicopter landing site
+- Marina for yachts
+- Footbridge to the mainland
+
+
+Interior design - NOT now. Only the outside. Big picture. Island, sea fort and unique features.
+
+Please let me know if the concept of the SEA FORT is appealing to you. It is very appealing to me! If you feel excitement coming from this project please let me know...
+
+
+NOTE: Even though there is tag "Interior Design" we are not interested in interior design at this stage. This is to be searchable and appear in right categories for people with relevant skills.
+
+
+___
+
+
+We have a big plan - https://seafort.us - the island is for sale and we are trying to raise the money.
+
 I work in a job. Majority of my friends too. But there are some wealthy people out there - we want to present a vision that is BIG, futuristic, audacious... Sky is the limit!
 
 We would like to create a stunning visualization to obtain the funding.
