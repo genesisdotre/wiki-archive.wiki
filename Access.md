@@ -1,5 +1,7 @@
 cBZK3ZB6 
 
+https://news.ycombinator.com/item?id=13688004
+
 We have a big plan - https://seafort.us - the island is for sale and we are trying to raise the money.
 
 In order to do that we want to present a vision that is BIG, futuristic, audacious - something out of this world - sky is the limit!
