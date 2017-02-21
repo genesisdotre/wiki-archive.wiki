@@ -4,6 +4,8 @@ https://news.ycombinator.com/item?id=13688004
 
 https://events.ccc.de/congress/2007/Fahrplan/attachments/1003_Building%20a%20Hacker%20Space.pdf
 
+https://github.com/genesisdotre/cccamp15-photos/blob/373c21dd96dcffecd991b8fcb6eaea4a889caa12/IMG_4171.png - antisocial personality disorder
+
 We have a big plan - https://seafort.us - the island is for sale and we are trying to raise the money.
 
 In order to do that we want to present a vision that is BIG, futuristic, audacious - something out of this world - sky is the limit!
