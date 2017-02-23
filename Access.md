@@ -1,3 +1,18 @@
+Some basic Google searches got me there:
+
+• https://tourguides.viator.com/Listing.aspx?Country=Mexico&Region=Guerrero&City=Acapulco
+
+• https://www.toursbylocals.com/Acapulco-Tours
+
+• https://www.tripadvisor.co.uk/Travel-g150787-c12729/Acapulco:Mexico:Private.Drivers.And.Tour.Guides.html
+
+Do you have any recommendations / suggestions for private tour guides?
+
+I won't have much time, I speak only a few phrases in Spanish and I'm aware of https://en.wikipedia.org/wiki/List_of_cities_by_murder_rate
+
+Your advice / help / contribution are welcome!
+
+
 http://www.erikwernquist.com/wanderers/ - 7 planets
 
 Acapulco tour guide - https://www.tripadvisor.co.uk/Travel-g150787-c12729/Acapulco:Mexico:Private.Drivers.And.Tour.Guides.html
