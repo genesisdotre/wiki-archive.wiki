@@ -14,19 +14,22 @@ Nature already knows how to grow food, there is abundant energy coming from the 
 
 
 
-Food
+***
+
+
+### Food
 
 Fresh, organic, non-processed, locally grown.
 
-Live
+### Place to live
 
 Passive house standard. Low maintenance.
 
-Family
+### Family
 
 It takes a village to raise a child. Nuclear family is… 
 
-Education
+### Education
 
 Communication, Relationships, Leadership, Problem Solving, Logical Thinking.
 
@@ -35,10 +38,10 @@ Communication, Relationships, Leadership, Problem Solving, Logical Thinking.
 Bonus kickback:
 Hiring faciliators and experts in the field to mentor people participating in the build / renovation. To learn construction skills is an investment in adults education who then can share their experience in other projects.
 
-
-
 Example: Garbage Warrior. 
 
+
+***
 
 
 
@@ -49,21 +52,21 @@ Genie is out of the battle, cannabis is the fastest growing industry in the US a
 Too bad existing pharma industry don’t see incentives of healing patients, they are in business of hooking people to use medications.
 On top of that it is difficult to undo 50 years of media propaganda.
 
+***
 
+# Climate change is real.
 
-Climate change is real.
+* Lake Chad
+* Aral Sea
+* Hottest Year on record
+* Ice cap
+* Exxon 
 
-Lake Chad
-Aral Sea
-Hottest Year on record
-Ice cap
-Exxon 
+It is very likely that we will establish permanent base on Mars via efforts of Elon Musk. Martian is a great movie and general public is more and more acquinted with the cept of space travel)
 
-It is very likely that we will establish permanent base on Mars via efforts of Elon Musk. Martian is a great movie and general public is more and more acquinted with the concept of space travel)
+***
 
-
-
-Downside protection:
+# Downside protection:
 
 Arable Land (for agriculture) and real estate will always keep part of its value.
 
@@ -93,10 +96,10 @@ EXAMPLE FROM TODAY:
 
 CHURCH!
 
-For the price of a garage in London. Hard to find any residential dwelling for that price.
+For the price of a garage in London. Hard to find any residential lling for that price.
 
 
-
+***
 
 
 Inspiration:
@@ -106,7 +109,7 @@ Aurovolle
 Respace projects - they managed to achive miracles with £250... 
 WeWork, WeLive - see their valuation on BuzzFeed
 
-
+***
 
 Support Network
 
@@ -115,6 +118,7 @@ I've been working with a number of organisations - New Earth Nation, Awakening S
 On the other side of the spectrum there are initiatives such as Liberland, Private Cities, SeaStading.
 
 
+***
 
 
 My current accoplishments:
