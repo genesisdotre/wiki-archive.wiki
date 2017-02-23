@@ -1,7 +1,4 @@
-Rent in London is 10x more expensive: https://www.numbeo.com/cost-of-living/compare_cities.jsp?country1=United+Kingdom&country2=Mexico&city1=London&city2=Acapulco
-
-Not to mention the weather, LOL.
-
+http://www.erikwernquist.com/wanderers/ - 7 planets
 
 cBZK3ZB6 
 
