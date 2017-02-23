@@ -1,3 +1,6 @@
+http://i.huffpost.com/gen/4332566/images/o-CONNECTED-PLANET-facebook.jpg
+
+
 Some basic Google searches got me there:
 
 • https://tourguides.viator.com/Listing.aspx?Country=Mexico&Region=Guerrero&City=Acapulco
