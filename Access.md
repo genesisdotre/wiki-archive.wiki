@@ -1,5 +1,7 @@
 http://www.erikwernquist.com/wanderers/ - 7 planets
 
+Acapulco tour guide - https://www.tripadvisor.co.uk/Travel-g150787-c12729/Acapulco:Mexico:Private.Drivers.And.Tour.Guides.html
+
 cBZK3ZB6 
 
 https://news.ycombinator.com/item?id=13688004
