@@ -1,5 +1,7 @@
 http://i.huffpost.com/gen/4332566/images/o-CONNECTED-PLANET-facebook.jpg
 
+https://www.youtube.com/watch?v=GH3vwGY-zTk - Triodos bank
+
 http://www.huffingtonpost.com/david-seaman/ethereum-tests-light-spee_b_11452612.html
 
 
