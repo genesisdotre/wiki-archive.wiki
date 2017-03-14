@@ -10,10 +10,19 @@ https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/503596
 ZDJECIA JOLA + DZIECI + DOKUMENTY
 
 Akt malzenstwa? Akt urodzenia dzieci?
+(READ)
+
+
+https://www.gov.uk/eea-registration-certificate/permanent-residence
+
+That means you must wait another 12 months if you’ve only lived in the UK for 5 years when you get your document.
+But you can apply immediately if:
+* you’ve already lived in the UK for 6 years when you get your document
 
 
 
-https://news.ycombinator.com/item?id=13849430
+
+https://news.ycombinator.com/item?id=13849430 - blogs
 
 http://www.rightmove.co.uk/property-for-sale/property-58079374.html
 
