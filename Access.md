@@ -1,3 +1,18 @@
+https://www.gov.uk/get-proof-employment-history
+
+Use this form if you need confirmation of your employment history to make a claim for compensation.
+
+https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/503596/Employer_Proforma.pdf
+
+
+
+
+ZDJECIA JOLA + DZIECI + DOKUMENTY
+
+Akt malzenstwa? Akt urodzenia dzieci?
+
+
+
 https://news.ycombinator.com/item?id=13849430
 
 http://www.rightmove.co.uk/property-for-sale/property-58079374.html
