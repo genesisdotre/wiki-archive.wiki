@@ -1,3 +1,5 @@
+https://www.videopixie.com/blog/crowdfunding-video-cost-benchmark-what-works-how-much-to-spend
+
 # CityGroup
 
 https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
