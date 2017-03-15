@@ -1,3 +1,13 @@
+# CityGroup
+
+https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
+
+https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
+
+http://www.cbsnews.com/news/enrons-smoking-gun-memos/
+
+_____
+
 https://www.gov.uk/get-proof-employment-history
 
 Use this form if you need confirmation of your employment history to make a claim for compensation.
