@@ -2,7 +2,7 @@
 
 https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
 
-https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
+https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians - new age investments melchizedek
 
 http://www.cbsnews.com/news/enrons-smoking-gun-memos/
 
