@@ -1,5 +1,7 @@
 http://computers-are-fast.github.io/
 
+https://news.ycombinator.com/item?id=13941923
+
 https://www.videopixie.com/blog/crowdfunding-video-cost-benchmark-what-works-how-much-to-spend
 
 # CityGroup
