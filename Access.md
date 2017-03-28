@@ -6,6 +6,8 @@ https://www.videopixie.com/blog/crowdfunding-video-cost-benchmark-what-works-how
 
 https://github.com/luanfujun/deep-photo-styletransfer
 
+https://github.com/jcjohnson/neural-style/blob/master/INSTALL.md
+
 # CityGroup
 
 https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
