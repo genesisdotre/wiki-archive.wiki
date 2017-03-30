@@ -1,3 +1,15 @@
+I just saw StackOverflow Developer Survey Results: http://stackoverflow.com/insights/survey/2017/
+
+And realised it's H1-B filing season. 
+
+  Name: Michal Stefanow
+  Location: London, UK
+  Remote: YES
+  Willing to relocate: YES
+  Technologies: JavaScript, node, Angular, front-end
+  Résumé/CV: https://docs.google.com/document/d/1uD7eumDLb1jK-NCi0f1NfBlxAk0cAtmdv4I0cqdJ8Qc/edit?usp=sharing
+  Email: email [at] genesis.re
+
 vCTx3XE9
 
 http://computers-are-fast.github.io/
