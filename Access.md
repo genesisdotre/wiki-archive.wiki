@@ -1,3 +1,8 @@
+http://blockchaincapital.tokenhub.com/
+Humaniq
+Dating Tokens
+So many ICO!
+
 I just saw StackOverflow Developer Survey Results: http://stackoverflow.com/insights/survey/2017/
 
 And realised it's H1-B filing season. 
