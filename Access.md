@@ -1,3 +1,5 @@
+https://astralship.org/images/stepping-down-hacker-news.png
+
 http://blockchaincapital.tokenhub.com/
 Humaniq
 Dating Tokens
