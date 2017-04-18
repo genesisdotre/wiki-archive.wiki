@@ -1,6 +1,9 @@
 https://www.amazon.com/Great-Game-Business-Expanded-Updated/dp/0385348339/ref=sr_1_1_twi_pap_1?s=books&ie=UTF8&qid=1492483380&sr=1-1&keywords=jack+stack
 
 law of attraction: http://www.abraham-hicks.com/lawofattractionsource/index.php
+http://www.bentinhomassaro.com/
+http://www.drunvalo.net/
+London Real
 
 https://cses.fi/book.html + how we built the place
 
