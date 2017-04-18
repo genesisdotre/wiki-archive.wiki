@@ -1,5 +1,7 @@
 https://www.amazon.com/Great-Game-Business-Expanded-Updated/dp/0385348339/ref=sr_1_1_twi_pap_1?s=books&ie=UTF8&qid=1492483380&sr=1-1&keywords=jack+stack
 
+https://cses.fi/book.html + how we built the place
+
 https://astralship.org/images/stepping-down-hacker-news.png
 
 http://blockchaincapital.tokenhub.com/
