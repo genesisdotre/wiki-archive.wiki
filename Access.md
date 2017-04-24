@@ -1,9 +1,12 @@
-http://www.ebay.co.uk/itm/Compact-magnetic-Lightning-to-USB-cable-Keychain-iPhone-5-6-6S-7-Plus-Ipad-Air-/142203449783?hash=item211bfc71b7:g:mwMAAOSwA3dYRxcF
+http://www.ebay.co.uk/itm/Compact-magnetic-Lightning-to-USB-cable-Keychain-iPhone-5-6-6S-7-Plus-Ipad-Air-/142203449783?hash=item211bfc71b7:g:mwMAAOSwA3dYRxcF - iPhone cable
 
 https://www.jimmyjoy.com/products/plenny-shake-vegan
 
-https://www.kinesis-ergo.com/shop/freestyle2-blue-mac/ - https://www.ergonomics.co.uk/Kinesis_Freestyle2_Bluetooth_Keyboard.html - once I settle in the office...
+https://www.kinesis-ergo.com/shop/freestyle2-blue-mac/ - 
 
+https://www.ergonomics.co.uk/Kinesis_Freestyle2_Bluetooth_Keyboard.html - once I settle in the office...
+
+THEt
 
 `Km96Matc`
 
