@@ -2,7 +2,7 @@ http://www.ebay.co.uk/itm/Compact-magnetic-Lightning-to-USB-cable-Keychain-iPhon
 
 https://www.jimmyjoy.com/products/plenny-shake-vegan
 
-https://www.kinesis-ergo.com/shop/freestyle2-blue-mac/
+https://www.kinesis-ergo.com/shop/freestyle2-blue-mac/ - https://www.ergonomics.co.uk/Kinesis_Freestyle2_Bluetooth_Keyboard.html - once I settle in the office...
 
 
 `Km96Matc`
