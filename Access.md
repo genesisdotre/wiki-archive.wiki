@@ -1,3 +1,7 @@
+http://www.londonshootfighterseast.com/timetable/
+http://crossfitthames.com/getting-started/
+http://www.crossfit1864.com/classschedule/#tmup=/p/185907-crossfit-1864/memberships/
+
 socialvisits.pentonville@hmps.gsi.gov.uk
 
 http://www.ebay.co.uk/itm/Compact-magnetic-Lightning-to-USB-cable-Keychain-iPhone-5-6-6S-7-Plus-Ipad-Air-/142203449783?hash=item211bfc71b7:g:mwMAAOSwA3dYRxcF - iPhone cable
