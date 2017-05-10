@@ -1,3 +1,5 @@
+https://wavesplatform.com/
+
 http://www.londonshootfighterseast.com/timetable/
 http://crossfitthames.com/getting-started/
 http://www.crossfit1864.com/classschedule/#tmup=/p/185907-crossfit-1864/memberships/
