@@ -1,3 +1,5 @@
+Hat with LED, facial detection software: https://thenextweb.com/artificial-intelligence/2016/11/02/facial-recognition-still-cant-beat-a-22-cent-pair-of-sunglasses/
+
 https://wavesplatform.com/
 
 http://www.londonshootfighterseast.com/timetable/
