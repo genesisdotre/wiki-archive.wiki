@@ -1,3 +1,5 @@
+Theme Camps: https://burningman.org/culture/history/brc-history/event-archives/2016-event-archive/2016-theme-camps/
+
 Hat with LED, facial detection software: https://thenextweb.com/artificial-intelligence/2016/11/02/facial-recognition-still-cant-beat-a-22-cent-pair-of-sunglasses/
 
 https://wavesplatform.com/
