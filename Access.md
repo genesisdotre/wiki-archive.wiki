@@ -4,31 +4,13 @@ https://www.jimmyjoy.com/products/plenny-shake-vegan
 
 https://docs.google.com/presentation/d/1R07PlUa65ff2FX_snxIjiQSjfMxvSzfGfyew-SDexM8
 
-
-
-# CityGroup
-
-https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
-
-https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians - 
-
-http://www.cbsnews.com/news/enrons-smoking-gun-memos/
-
-_____
-
-
-
-
-https://news.ycombinator.com/item?id=13849430 - blogs
-
 Church for sale: http://www.rightmove.co.uk/property-for-sale/property-58079374.html
 
 http://www.erikwernquist.com/wanderers/ - 7 planets
 
+________________________
 
-
-
-I would like to heal my relationship with money.
+# I would like to heal my relationship with money.
 
 In the past 5 years I went 10x - that included living in a foreign country, having 2 kids without support from family, and multiple / ongoing difficulties with my wife - there was not a 12 month period when we didn't live together.
 
@@ -44,38 +26,9 @@ To the point where:
 
 I need to heal my relationship.
 
-
 *****
 
-
-
-
+# Meetups
 http://meetup.com/voicehacker/
 
 http://www.meetup.com/London-Parent-Tech-meetup/members/
-
-http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-war-blacks-hippie/ --->
-
-"""" "You understand what I'm saying? We knew we couldn't make it illegal to be either against the war or black, but by getting the public to associate the hippies with marijuana and blacks with heroin. And then criminalizing both heavily, we could disrupt those communities," Ehrlichman said. "We could arrest their leaders. raid their homes, break up their meetings, and vilify them night after night on the evening news. Did we know we were lying about the drugs? Of course we did." """"
-
-http://airshipdaily.com/eat-prey-drug-the-hollow-earth
-
-Tallest structure in the world.
-
-Love and Light
-
-Gas lighter than Air.
-
-http://relocateme.eu/blog/life-hacks-for-software-developers-how-to-find-a-job-with-relocation-to-europe/
-
-http://relocateme.eu/blog/it-talent-support-in-relocation-to-the-uk/
-
-*show me love, one night affairs.
-
-https://play.spotify.com/search/calvin%20florence --- 1 minute --- BOOOOOOOMM!M!!M!M!!M!M!M!
-
----
-
-https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel
-
-While awaiting a ruling on his legal appeal and still protesting SocGen's stance in his case, Kerviel met with Pope Francis in Rome and undertook a pilgrimage from Rome to Paris against the "tyranny of the markets"
