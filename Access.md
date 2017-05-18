@@ -23,31 +23,20 @@ https://news.ycombinator.com/item?id=13849430 - blogs
 
 Church for sale: http://www.rightmove.co.uk/property-for-sale/property-58079374.html
 
-https://news.ycombinator.com/item?id=13816627 - Children programming
-
-
-
 http://www.erikwernquist.com/wanderers/ - 7 planets
 
 
 
 
-https://news.ycombinator.com/item?id=13688004
-
-https://events.ccc.de/congress/2007/Fahrplan/attachments/1003_Building%20a%20Hacker%20Space.pdf
-
-https://news.ycombinator.com/item?id=13372985 --- phishing
-
-https://news.ycombinator.com/item?id=13150785
-
 I would like to heal my relationship with money.
 
-In the past 5 years I went 10x - that included living in a foreign country, having 2 kids without support from family, and multiple / ongoing difficulties with my wife - there was a 12 month period when we didn't live together.
+In the past 5 years I went 10x - that included living in a foreign country, having 2 kids without support from family, and multiple / ongoing difficulties with my wife - there was not a 12 month period when we didn't live together.
 
-Now kids are growing older (4.5 and 2 as of now) and becoming more independent - I can do more stuff with them - I have more time, more energy - in other words I'm becoming younger.
+Now kids are growing older (5 and 2.5 as of now) and becoming more independent - I can do more stuff with them - I have more time, more energy - in other words I'm becoming younger.
 
 I know I should be saving.
 In fact I dislike spending money.
+
 
 To the point where:
 * I spend: I feel bad
@@ -61,26 +50,9 @@ I need to heal my relationship.
 
 
 
-
-http://abraham-pop.s3.amazonaws.com/GettingEverythingNew.pdf
-
-http://www.ebay.co.uk/itm/Girl-tech-im-me-wireless-instant-messaging-system-/122266047311?hash=item1c779fd34f:g:LxEAAOSwiDFYRGWP
-
-http://isap.sejm.gov.pl/Download;jsessionid=F14D65375D334F3A70C9EE8F0CBB8EE3?id=WDU20051791485&type=3
-
-https://github.com/spite/THREE.CubemapToEquirectangular - WOW
-
-http://www.metoffice.gov.uk/climate/uk/regional-climates/wl#temperature
-
 http://meetup.com/voicehacker/
 
-Collectively raising vibration of the planet.
-
 http://www.meetup.com/London-Parent-Tech-meetup/members/
-
-Psychedelic Supper - Brighton
-
-https://en.wikipedia.org/wiki/Battle_of_Mosul_(2016) ---> War on Drugs
 
 http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-war-blacks-hippie/ --->
 
