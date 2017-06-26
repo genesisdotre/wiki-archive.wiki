@@ -1,5 +1,9 @@
 Thrive Movie: https://www.youtube.com/watch?v=lEV5AFFcZ-s
 
+https://en.wikipedia.org/wiki/New_Age_communities
+
+https://en.wikipedia.org/wiki/List_of_intentional_communities
+
 socialvisits.pentonville@hmps.gsi.gov.uk
 
 https://fcc.im/2t3kQ5x
