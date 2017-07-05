@@ -1,3 +1,5 @@
+Treasure hunt - https://medium.com/@BambouClub/a-treasure-hunt-solve-this-puzzle-to-find-the-riches-35916c81be9b
+
 Thrive Movie: https://www.youtube.com/watch?v=lEV5AFFcZ-s
 
 https://en.wikipedia.org/wiki/New_Age_communities
