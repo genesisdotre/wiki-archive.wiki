@@ -38,6 +38,31 @@ To the point where:
 
 I need to heal my relationship.
 
+______
+
+### 2017-07-05 Jay
+
+Up until now.
+
+Intuition.
+Trust your gut.
+Trust your feelings
+Mentors, way of the middle, gurus.
+Books - lifetime of experience
+
+
+Didn't accomplish 2016
+Accomplish 2017
+Rather than being happy in 2017, I regret the one year period.
+What a virus!!!
+The only time is now, time is strange concept.
+
+
+
+Ale dojebalem ze szczurem, przejebane do kwadratu!
+Zaluje - akcje z nienawisci sa niehalo
+Prawo karmy, wszystko wraca
+
 *****
 
 # Meetups
