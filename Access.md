@@ -11,6 +11,8 @@ Coursera
 EdX
 Udemy
 
+Buy: http://www.ebay.co.uk/itm/Outdoor-Inflatable-Sofa-Air-Bed-Lounger-Chair-Sleeping-Bag-Mattress-Seat-Sports/162543980862
+
 _____________
 
 Detailed history - https://en.wikipedia.org/wiki/Tim_Scully + https://en.wikipedia.org/wiki/HyperNormalisation
