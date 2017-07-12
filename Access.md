@@ -1,3 +1,18 @@
+## Kundalini
+
+#yogacourseonline
+#beginnerskundalini
+#datewithyuorself
+
+CODY APP
+UDAYA
+
+Coursera
+EdX
+Udemy
+
+_____________
+
 Detailed history - https://en.wikipedia.org/wiki/Tim_Scully + https://en.wikipedia.org/wiki/HyperNormalisation
 
 VM in Google Docs: https://news.ycombinator.com/item?id=14701460
