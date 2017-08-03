@@ -1,3 +1,21 @@
+I know that the most typical answer on this site is to "hire a lawyer".
+
+Yes, I'm going to hire a lawyer, in fact yesterday I've talked to two lawyers - they told me 
+
+Also please note:
+
+* I believe that background information matters
+* I believe in open-source
+* I believe in crowdsourced wisdom
+* there is a phrase "only lawyers win in court"
+* search "IBM Watson lawyers" and learn how AI is changing the legal research
+
+I'm a pioneer of a new paradigm and I base my actions on honesty and integrity.
+
+
+
+----
+
 ## Kundalini
 
 #yogacourseonline
